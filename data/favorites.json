@@ -1,0 +1,41 @@
+{
+  "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": [
+    {
+      "id": "7d8659cc-ef26-4a50-bf61-e7d2ff626ae2",
+      "type": "image",
+      "content": "/uploads/1773943030031-d5908a4e-f716-4b67-a335-6528ca65fe92.jpg",
+      "fileName": "",
+      "senderName": "刘",
+      "timestamp": 1773943030062,
+      "chatType": "pm",
+      "voteId": "",
+      "savedAt": 1773957174679
+    }
+  ],
+  "3a216884-7ac3-475d-a3a2-7727664f5b44": [
+    {
+      "id": "msg_vote_v_1773720235874_swt2a",
+      "type": "vote",
+      "content": "",
+      "fileName": "",
+      "senderName": "李航",
+      "timestamp": 1773720235875,
+      "chatType": "cg",
+      "savedAt": 1773720670754
+    }
+  ],
+  "93b6263e-7969-4518-b559-8546126547ce": [],
+  "f936f75b-bbdd-41f2-81c1-e35fad893744": [
+    {
+      "id": "11ca4f46-55b4-4261-b7bc-7656e21a0af5",
+      "type": "image",
+      "content": "/uploads/1774356372578-0a7be70f-1cec-4c84-a0a8-cb2ddc760852.png",
+      "fileName": "",
+      "senderName": "张",
+      "timestamp": 1774357319382,
+      "chatType": "hall",
+      "voteId": "",
+      "savedAt": 1774359590579
+    }
+  ]
+}

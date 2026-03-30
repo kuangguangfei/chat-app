@@ -1,0 +1,32 @@
+{
+  "minimax_ai_bot": [
+    {
+      "id": "046b4a79-da07-4549-a509-a1a4f3afea1e",
+      "from": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "to": "minimax_ai_bot",
+      "fromUser": {
+        "id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+        "username": "kuang",
+        "nickname": "kellen",
+        "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png"
+      },
+      "message": "",
+      "status": "pending",
+      "createdAt": 1774633153423
+    },
+    {
+      "id": "eb0d11a6-64ef-4694-a4bb-28cfd246d587",
+      "from": "93b6263e-7969-4518-b559-8546126547ce",
+      "to": "minimax_ai_bot",
+      "fromUser": {
+        "id": "93b6263e-7969-4518-b559-8546126547ce",
+        "username": "liu",
+        "nickname": "刘",
+        "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png"
+      },
+      "message": "",
+      "status": "pending",
+      "createdAt": 1774874136908
+    }
+  ]
+}

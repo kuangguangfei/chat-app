@@ -1,0 +1,424 @@
+{
+  "transactions": [
+    {
+      "id": "tx_c4726899-63aa-4564-8456-e60967492092",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "theme_sakura",
+      "item_name": "樱花飞舞",
+      "price": 50000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774208045585
+    },
+    {
+      "id": "tx_72fa6c77-c89d-4741-bc88-bf1811345cad",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "theme_winter",
+      "item_name": "雪花纷飞",
+      "price": 50000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774208050086
+    },
+    {
+      "id": "tx_96e09e90-593e-43e6-a639-f098c0280f8b",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "theme_rain",
+      "item_name": "雨滴涟漪",
+      "price": 50000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774208054647
+    },
+    {
+      "id": "tx_7c22d8aa-331b-446a-9c16-895d6fd3f7a2",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "entrance_fireworks",
+      "item_name": "烟花盛宴",
+      "price": 35000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774208058647
+    },
+    {
+      "id": "tx_74c8bb69-dc47-47d7-baf7-af6520e03fac",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "entrance_confetti",
+      "item_name": "彩带飞扬",
+      "price": 20000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774208060234
+    },
+    {
+      "id": "tx_1531f91e-4a72-4696-83e0-1150eea68f22",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "entrance_thunder",
+      "item_name": "雷霆万钧",
+      "price": 60000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774208061607
+    },
+    {
+      "id": "tx_08e85263-9429-4ed0-b371-73dba071f1e9",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "entrance_spaceship",
+      "item_name": "星际战舰",
+      "price": 150000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774208063247
+    },
+    {
+      "id": "tx_e6e2c594-be93-4a5f-8636-7280973b093d",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "entrance_castle",
+      "item_name": "天空之城",
+      "price": 200000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774208064450
+    },
+    {
+      "id": "tx_6357bbb4-fe77-48b9-89ce-7ffb89850299",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "entrance_galaxy",
+      "item_name": "星河漫步",
+      "price": 180000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774208065607
+    },
+    {
+      "id": "tx_08b94844-bbd5-4036-aa4e-d836f3c3842f",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "frame_nature_leaf",
+      "item_name": "自然藤蔓",
+      "price": 30000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774208069046
+    },
+    {
+      "id": "tx_967cb2a3-4ebd-404f-a373-ea8aaa63744b",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "frame_tiktok_cool",
+      "item_name": "抖音炫酷",
+      "price": 50000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774208070454
+    },
+    {
+      "id": "tx_d93d5042-bc05-4789-ad0e-07197bffe766",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "frame_qq_yellow_diamond",
+      "item_name": "贵族黄钻",
+      "price": 100000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774208071724
+    },
+    {
+      "id": "tx_d42160f9-0771-4eac-8cf3-1c7b5aed8ee4",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "frame_qq_blue",
+      "item_name": "青春蓝框",
+      "price": 25000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774208072844
+    },
+    {
+      "id": "tx_52b86b75-ba42-41ba-b720-ba0827ff4168",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "frame_qq_cute_cat",
+      "item_name": "萌宠猫咪",
+      "price": 30000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774208074044
+    },
+    {
+      "id": "tx_230577b8-5be2-42f9-b1c2-fce0ce3cd1b6",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "frame_xiaohongshu_red",
+      "item_name": "文艺红框",
+      "price": 40000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774208075206
+    },
+    {
+      "id": "tx_55180b14-3f15-4c0a-a279-041ebbb88f7f",
+      "user_id": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "item_id": "entrance_confetti",
+      "item_name": "彩带飞扬",
+      "price": 20000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774209016193
+    },
+    {
+      "id": "tx_7e062919-42b8-4258-978e-c688d96aa951",
+      "user_id": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "item_id": "entrance_spaceship",
+      "item_name": "星际战舰",
+      "price": 150000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774209021754
+    },
+    {
+      "id": "tx_fef32b55-d2ad-47b0-92c3-2a8aa3c69621",
+      "user_id": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "item_id": "theme_winter",
+      "item_name": "雪花纷飞",
+      "price": 50000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774209029553
+    },
+    {
+      "id": "tx_e1ed81bf-f537-426c-b1c1-bf37da65f60f",
+      "user_id": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "item_id": "theme_rain",
+      "item_name": "雨滴涟漪",
+      "price": 50000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774209030993
+    },
+    {
+      "id": "tx_4ef1f0c9-2714-4b73-bb78-d500ad562518",
+      "user_id": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "item_id": "theme_sakura",
+      "item_name": "樱花飞舞",
+      "price": 50000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774209033726
+    },
+    {
+      "id": "tx_a3ae61df-23ae-444b-8b2d-fc7947d9c9a4",
+      "user_id": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "item_id": "frame_tiktok_cool",
+      "item_name": "抖音炫酷",
+      "price": 50000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774209039782
+    },
+    {
+      "id": "tx_93d33cf9-0e39-4b56-9d7d-87770ba9f6de",
+      "user_id": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "item_id": "entrance_fireworks",
+      "item_name": "烟花盛宴",
+      "price": 35000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774209044384
+    },
+    {
+      "id": "tx_444d130d-f6b6-4094-93e6-09327a95a531",
+      "user_id": "93b6263e-7969-4518-b559-8546126547ce",
+      "item_id": "entrance_castle",
+      "item_name": "天空之城",
+      "price": 200000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774210806507
+    },
+    {
+      "id": "tx_1b09a903-4d88-4a46-99fe-a6fabd33c2b7",
+      "user_id": "93b6263e-7969-4518-b559-8546126547ce",
+      "item_id": "entrance_confetti",
+      "item_name": "彩带飞扬",
+      "price": 20000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774210812237
+    },
+    {
+      "id": "tx_af94bd4c-3afd-4ee9-b4f1-5bde80a6e6d8",
+      "user_id": "93b6263e-7969-4518-b559-8546126547ce",
+      "item_id": "theme_winter",
+      "item_name": "雪花纷飞",
+      "price": 50000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774210816350
+    },
+    {
+      "id": "tx_f00a68ee-6584-45b5-859c-3753b5ec3823",
+      "user_id": "93b6263e-7969-4518-b559-8546126547ce",
+      "item_id": "frame_xiaohongshu_red",
+      "item_name": "文艺红框",
+      "price": 40000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774210955988
+    },
+    {
+      "id": "tx_7aaf0791-e7ef-408b-937f-d20edbb4548e",
+      "user_id": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "item_id": "entrance_castle",
+      "item_name": "天空之城",
+      "price": 200000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774214447914
+    },
+    {
+      "id": "tx_e21255fe-0808-4b30-92cf-34f75bc54b0d",
+      "user_id": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "item_id": "entrance_galaxy",
+      "item_name": "星河漫步",
+      "price": 180000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774214450374
+    },
+    {
+      "id": "tx_e7e8ba88-1705-45d9-ba7e-1db7c29a90bc",
+      "user_id": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "item_id": "entrance_thunder",
+      "item_name": "雷霆万钧",
+      "price": 60000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774214451784
+    },
+    {
+      "id": "tx_87aa2c48-9153-46e3-b39e-86ec463eb986",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "bubble_rainbow",
+      "item_name": "彩虹糖果",
+      "price": 55000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774214536634
+    },
+    {
+      "id": "tx_bd0af780-2046-4f9d-8301-990b4a636ff5",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "bubble_dark",
+      "item_name": "暗夜魅影",
+      "price": 42000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774214537686
+    },
+    {
+      "id": "tx_e7c23ea4-9772-40d5-a509-fd5c2534e33e",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "bubble_lemon",
+      "item_name": "柠檬苏打",
+      "price": 15000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774214538780
+    },
+    {
+      "id": "tx_47491837-197b-4b20-af97-0aa93326a391",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "bubble_mint",
+      "item_name": "薄荷清新",
+      "price": 22000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774214539813
+    },
+    {
+      "id": "tx_9c33a284-3fe5-48db-b966-e02c4f09b447",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "bubble_sunset",
+      "item_name": "落日余晖",
+      "price": 38000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774214540828
+    },
+    {
+      "id": "tx_c4471e64-fcf7-4c16-80ea-e2732abfcd73",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "bubble_starry",
+      "item_name": "星空紫梦",
+      "price": 45000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774214541962
+    },
+    {
+      "id": "tx_0fa7a951-5a55-406d-a09f-45df794849e3",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "bubble_cloud",
+      "item_name": "蓝天白云",
+      "price": 18000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774214543121
+    },
+    {
+      "id": "tx_18159d9e-fbc9-4198-ab14-fc06a8625a2b",
+      "user_id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "item_id": "bubble_heart",
+      "item_name": "甜心粉泡",
+      "price": 25000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774214544417
+    },
+    {
+      "id": "tx_de2f5138-9c30-4e48-913f-dc825db3d530",
+      "user_id": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "item_id": "bubble_cloud",
+      "item_name": "蓝天白云",
+      "price": 18000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774308261991
+    },
+    {
+      "id": "tx_8d67a2b0-b269-4e0c-a569-587b65c39f99",
+      "user_id": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "item_id": "bubble_mint",
+      "item_name": "薄荷清新",
+      "price": 22000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774308649024
+    },
+    {
+      "id": "tx_94ecb73c-11b8-42e9-a5d0-ad2743e762bb",
+      "user_id": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "item_id": "wallpaper_sakura_petals",
+      "item_name": "樱花飘落",
+      "price": 25000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774368746982
+    },
+    {
+      "id": "tx_9929660d-2844-4f94-8c1b-5b13fa1f579d",
+      "user_id": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "item_id": "wallpaper_northern_lights",
+      "item_name": "极光之夜",
+      "price": 55000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774368856598
+    },
+    {
+      "id": "tx_1bce9b3f-0c2c-4525-b39b-505025f34c5d",
+      "user_id": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "item_id": "wallpaper_autumn_forest",
+      "item_name": "秋日森林",
+      "price": 15000,
+      "currency": "coins",
+      "type": "purchase",
+      "timestamp": 1774368886341
+    }
+  ]
+}

@@ -1,0 +1,589 @@
+{
+  "list": [
+    {
+      "id": "v_1773720235874_swt2a",
+      "chatType": "cg",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "question": "喜欢吃鱼吗🐟",
+      "options": [
+        {
+          "id": 0,
+          "text": "喜欢",
+          "voters": [
+            "93b6263e-7969-4518-b559-8546126547ce",
+            "3a216884-7ac3-475d-a3a2-7727664f5b44"
+          ]
+        },
+        {
+          "id": 1,
+          "text": "不喜欢",
+          "voters": []
+        },
+        {
+          "id": 2,
+          "text": "不知道没吃过",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1773979380000,
+      "creatorId": "3a216884-7ac3-475d-a3a2-7727664f5b44",
+      "creatorName": "李航",
+      "createdAt": 1773720235874,
+      "ended": true
+    },
+    {
+      "id": "v_1773720584673_6lj3i",
+      "chatType": "hall",
+      "chatId": null,
+      "question": "5",
+      "options": [
+        {
+          "id": 0,
+          "text": "1",
+          "voters": []
+        },
+        {
+          "id": 1,
+          "text": "2",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1773720540000,
+      "creatorId": "93b6263e-7969-4518-b559-8546126547ce",
+      "creatorName": "刘",
+      "createdAt": 1773720584673,
+      "ended": false
+    },
+    {
+      "id": "v_1773720979839_hpzqk",
+      "chatType": "cg",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "question": "5",
+      "options": [
+        {
+          "id": 0,
+          "text": "5",
+          "voters": [
+            "3a216884-7ac3-475d-a3a2-7727664f5b44",
+            "93b6263e-7969-4518-b559-8546126547ce"
+          ]
+        },
+        {
+          "id": 1,
+          "text": "2",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1773893760000,
+      "creatorId": "93b6263e-7969-4518-b559-8546126547ce",
+      "creatorName": "刘",
+      "createdAt": 1773720979839,
+      "ended": true
+    },
+    {
+      "id": "v_1773721576640_egafg",
+      "chatType": "cg",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "question": "999",
+      "options": [
+        {
+          "id": 0,
+          "text": "1",
+          "voters": [
+            "93b6263e-7969-4518-b559-8546126547ce",
+            "3a216884-7ac3-475d-a3a2-7727664f5b44",
+            "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+          ]
+        },
+        {
+          "id": 1,
+          "text": "2",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1773980760000,
+      "creatorId": "3a216884-7ac3-475d-a3a2-7727664f5b44",
+      "creatorName": "李航",
+      "createdAt": 1773721576640,
+      "ended": false
+    },
+    {
+      "id": "v_1773780984928_lo192",
+      "chatType": "cg",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "question": "1",
+      "options": [
+        {
+          "id": 0,
+          "text": "1",
+          "voters": []
+        },
+        {
+          "id": 1,
+          "text": "1",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1773780960000,
+      "creatorId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "creatorName": "罗曼康帝-匡",
+      "createdAt": 1773780984928,
+      "ended": false
+    },
+    {
+      "id": "v_1773783719841_78baz",
+      "chatType": "hall",
+      "chatId": null,
+      "question": "为什么我洗",
+      "options": [
+        {
+          "id": 0,
+          "text": "洗的好",
+          "voters": [
+            "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+            "93b6263e-7969-4518-b559-8546126547ce"
+          ]
+        },
+        {
+          "id": 1,
+          "text": "懒",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1773870060000,
+      "creatorId": "93b6263e-7969-4518-b559-8546126547ce",
+      "creatorName": "刘",
+      "createdAt": 1773783719841,
+      "ended": true
+    },
+    {
+      "id": "v_1773842951625_0uzor",
+      "chatType": "hall",
+      "chatId": null,
+      "question": "李航是傻子吗",
+      "options": [
+        {
+          "id": 0,
+          "text": "是的",
+          "voters": [
+            "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+          ]
+        },
+        {
+          "id": 1,
+          "text": "不是",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1773929340000,
+      "creatorId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "creatorName": "罗曼康帝-匡",
+      "createdAt": 1773842951625,
+      "ended": true
+    },
+    {
+      "id": "v_1773957269841_zaxub",
+      "chatType": "hall",
+      "chatId": null,
+      "question": "1",
+      "options": [
+        {
+          "id": 0,
+          "text": "1",
+          "voters": []
+        },
+        {
+          "id": 1,
+          "text": "1",
+          "voters": [
+            "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+          ]
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1774043640000,
+      "creatorId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "creatorName": "kellen",
+      "createdAt": 1773957269841,
+      "ended": true
+    },
+    {
+      "id": "v_1774057283634_62syi",
+      "chatType": "hall",
+      "chatId": null,
+      "question": "苹果还是菠萝",
+      "options": [
+        {
+          "id": 0,
+          "text": "1",
+          "voters": []
+        },
+        {
+          "id": 1,
+          "text": "2",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1774147320000,
+      "creatorId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "creatorName": "kellen",
+      "createdAt": 1774057283634,
+      "ended": true
+    },
+    {
+      "id": "v_1774064075040_hwfo6",
+      "chatType": "hall",
+      "chatId": null,
+      "question": "1",
+      "options": [
+        {
+          "id": 0,
+          "text": "3",
+          "voters": [
+            "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+            "93b6263e-7969-4518-b559-8546126547ce"
+          ]
+        },
+        {
+          "id": 1,
+          "text": "1",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1774755240000,
+      "creatorId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "creatorName": "kellen",
+      "createdAt": 1774064075040,
+      "ended": false
+    },
+    {
+      "id": "v_1774065943342_as9tt",
+      "chatType": "hall",
+      "chatId": null,
+      "question": "1",
+      "options": [
+        {
+          "id": 0,
+          "text": "1",
+          "voters": []
+        },
+        {
+          "id": 1,
+          "text": "1",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1774152300000,
+      "creatorId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "creatorName": "kellen",
+      "createdAt": 1774065943342,
+      "ended": true
+    },
+    {
+      "id": "v_1774138964614_e4xf6",
+      "chatType": "hall",
+      "chatId": null,
+      "question": "0",
+      "options": [
+        {
+          "id": 0,
+          "text": "0",
+          "voters": []
+        },
+        {
+          "id": 1,
+          "text": "0",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1772756520000,
+      "creatorId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "creatorName": "kellen",
+      "createdAt": 1774138964614,
+      "ended": false
+    },
+    {
+      "id": "v_1774308774065_czr2z",
+      "chatType": "hall",
+      "chatId": null,
+      "question": "苹果还是菠萝",
+      "options": [
+        {
+          "id": 0,
+          "text": "1",
+          "voters": []
+        },
+        {
+          "id": 1,
+          "text": "2",
+          "voters": [
+            "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+            "f936f75b-bbdd-41f2-81c1-e35fad893744"
+          ]
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1774395120000,
+      "anonymous": true,
+      "creatorId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "creatorName": "张",
+      "createdAt": 1774308774065,
+      "ended": false
+    },
+    {
+      "id": "v_1774309248277_4a7bv",
+      "chatType": "hall",
+      "chatId": null,
+      "question": "苹果还是菠萝",
+      "options": [
+        {
+          "id": 0,
+          "text": "1",
+          "voters": [
+            "f936f75b-bbdd-41f2-81c1-e35fad893744",
+            "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+          ]
+        },
+        {
+          "id": 1,
+          "text": "2",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1774402800000,
+      "anonymous": false,
+      "creatorId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "creatorName": "张",
+      "createdAt": 1774309248277,
+      "ended": false
+    },
+    {
+      "id": "v_1774313559417_ate14",
+      "chatType": "hall",
+      "chatId": null,
+      "question": "喜欢吃鱼吗🐟",
+      "options": [
+        {
+          "id": 0,
+          "text": "1",
+          "voters": []
+        },
+        {
+          "id": 1,
+          "text": "2",
+          "voters": [
+            "f936f75b-bbdd-41f2-81c1-e35fad893744"
+          ]
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1774399920000,
+      "anonymous": false,
+      "creatorId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "creatorName": "kellen",
+      "createdAt": 1774313559417,
+      "ended": false
+    },
+    {
+      "id": "v_1774321496767_pbzd3",
+      "chatType": "hall",
+      "chatId": null,
+      "question": "苹果还是菠萝",
+      "options": [
+        {
+          "id": 0,
+          "text": "1",
+          "voters": [
+            "f936f75b-bbdd-41f2-81c1-e35fad893744"
+          ]
+        },
+        {
+          "id": 1,
+          "text": "2",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1774494240000,
+      "anonymous": false,
+      "creatorId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "creatorName": "张",
+      "createdAt": 1774321496767,
+      "ended": false
+    },
+    {
+      "id": "v_1774324316564_gqkqi",
+      "chatType": "hall",
+      "chatId": null,
+      "question": "5",
+      "options": [
+        {
+          "id": 0,
+          "text": "5",
+          "voters": [
+            "f936f75b-bbdd-41f2-81c1-e35fad893744"
+          ]
+        },
+        {
+          "id": 1,
+          "text": "5",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1774583460000,
+      "anonymous": false,
+      "creatorId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "creatorName": "张",
+      "createdAt": 1774324316565,
+      "ended": false
+    },
+    {
+      "id": "v_1774325203284_u60b0",
+      "chatType": "hall",
+      "chatId": null,
+      "question": "苹果还是菠萝",
+      "options": [
+        {
+          "id": 0,
+          "text": "1",
+          "voters": [
+            "f936f75b-bbdd-41f2-81c1-e35fad893744",
+            "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+          ]
+        },
+        {
+          "id": 1,
+          "text": "1",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1774497960000,
+      "anonymous": false,
+      "creatorId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "creatorName": "张",
+      "creatorAvatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "createdAt": 1774325203284,
+      "ended": false
+    },
+    {
+      "id": "v_1774813691177_y7tou",
+      "chatType": "hall",
+      "chatId": null,
+      "question": "1",
+      "options": [
+        {
+          "id": 0,
+          "text": "1",
+          "voters": []
+        },
+        {
+          "id": 1,
+          "text": "1",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1774820880000,
+      "anonymous": false,
+      "creatorId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "creatorName": "kellen",
+      "creatorAvatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "createdAt": 1774813691177,
+      "ended": false
+    },
+    {
+      "id": "v_1774839815648_c0gis",
+      "chatType": "cg",
+      "chatId": "fca201b7-d5ee-4a48-b60b-681cda512a36",
+      "question": "1",
+      "options": [
+        {
+          "id": 0,
+          "text": "1",
+          "voters": []
+        },
+        {
+          "id": 1,
+          "text": "2",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1773975780000,
+      "anonymous": false,
+      "creatorId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "creatorName": "kellen",
+      "creatorAvatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "createdAt": 1774839815648,
+      "ended": false
+    },
+    {
+      "id": "v_1774873971739_nyet9",
+      "chatType": "cg",
+      "chatId": "81bc4109-bc09-4409-a322-5be4de103aaa",
+      "question": "1",
+      "options": [
+        {
+          "id": 0,
+          "text": "1",
+          "voters": []
+        },
+        {
+          "id": 1,
+          "text": "1",
+          "voters": []
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1773318720000,
+      "anonymous": false,
+      "creatorId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "creatorName": "kellen",
+      "creatorAvatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "createdAt": 1774873971739,
+      "ended": false
+    },
+    {
+      "id": "v_1774873995334_xl1yq",
+      "chatType": "cg",
+      "chatId": "81bc4109-bc09-4409-a322-5be4de103aaa",
+      "question": "苹果还是菠萝",
+      "options": [
+        {
+          "id": 0,
+          "text": "1",
+          "voters": []
+        },
+        {
+          "id": 1,
+          "text": "2",
+          "voters": [
+            "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+          ]
+        }
+      ],
+      "multiSelect": false,
+      "deadline": 1774960380000,
+      "anonymous": false,
+      "creatorId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "creatorName": "kellen",
+      "creatorAvatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "createdAt": 1774873995334,
+      "ended": false
+    }
+  ]
+}

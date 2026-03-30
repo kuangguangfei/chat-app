@@ -1,0 +1,569 @@
+/* =============================================
+   大富翁游戏样式 - Monopoly Game Styles (40格完整版)
+   ============================================= */
+
+/* 游戏侧边栏 */
+.game-sidebar {
+  position: fixed;
+  right: -420px;
+  top: 0;
+  width: 420px;
+  height: 100vh;
+  background: var(--sidebar-bg);
+  border-left: 1px solid var(--sidebar-border);
+  z-index: 200;
+  transition: right 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -4px 0 16px rgba(0,0,0,0.1);
+}
+
+.game-sidebar.active {
+  right: 0;
+}
+
+/* 游戏头部 */
+.game-header {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--sidebar-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--sidebar-header-bg);
+}
+
+.game-title {
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.game-title i {
+  color: #f59e0b;
+}
+
+#game-status {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+/* 游戏地图区域 */
+.game-map-container {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 40格环形地图 */
+.game-map {
+  position: relative;
+  width: 600px;
+  height: 600px;
+  background: #2d5a3d;
+  border-radius: 8px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  flex-shrink: 0;
+}
+
+/* 地图格子 */
+.mp-cell {
+  position: absolute;
+  background: #fff;
+  border: 1px solid #ccc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  font-size: 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.mp-cell-color {
+  width: 100%;
+  height: 8px;
+  flex-shrink: 0;
+}
+
+.mp-cell-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  text-align: center;
+}
+
+.mp-cell-name {
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1.1;
+  max-height: 20px;
+  overflow: hidden;
+}
+
+.mp-cell-price {
+  font-size: 8px;
+  color: #666;
+  margin-top: 2px;
+}
+
+.mp-cell-icon {
+  font-size: 16px;
+  margin-top: 2px;
+}
+
+/* 特殊格子样式 */
+.mp-cell.start { background: #dcfce7; }
+.mp-cell.jail { background: #fee2e2; }
+.mp-cell.parking { background: #dbeafe; }
+.mp-cell.goto-jail { background: #fef3c7; }
+.mp-cell.chest { background: #f3e8ff; }
+.mp-cell.chance { background: #fef3c7; }
+.mp-cell.tax { background: #fecaca; }
+
+/* 玩家标记容器 */
+.mp-players {
+  position: absolute;
+  bottom: 2px;
+  left: 2px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  max-width: 100%;
+}
+
+.mp-player-token {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  border: 1px solid #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  z-index: 10;
+}
+
+/* 房屋标记 */
+.mp-houses {
+  position: absolute;
+  top: 10px;
+  right: 2px;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.mp-owner-mark {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid #fff;
+  margin-bottom: 2px;
+}
+
+.mp-house {
+  font-size: 8px;
+}
+
+.mp-hotel {
+  font-size: 12px;
+}
+
+/* 骰子显示 */
+.dice-container {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  padding: 16px;
+  background: var(--tag-bg);
+  border-radius: 12px;
+  margin: 12px 0;
+}
+
+#dice-display {
+  display: flex;
+  gap: 16px;
+}
+
+#dice-display .dice {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(145deg, #ffffff, #e6e6e6);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 
+    0 4px 12px rgba(0,0,0,0.2),
+    inset 0 1px 2px rgba(255,255,255,0.8),
+    inset 0 -1px 2px rgba(0,0,0,0.1);
+  animation: diceBounce 0.3s ease;
+  overflow: hidden;
+}
+
+/* 骰子点数布局 */
+.dice-face {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+.dice-dot {
+  width: 8px;
+  height: 8px;
+  background: linear-gradient(145deg, #333, #111);
+  border-radius: 50%;
+  box-shadow: 
+    inset 0 1px 1px rgba(255,255,255,0.3),
+    0 1px 1px rgba(0,0,0,0.3);
+  align-self: center;
+  justify-self: center;
+}
+
+/* 各点数的布局 */
+.dice-face[data-value="1"] .dice-dot:nth-child(1) { grid-area: 2 / 2; }
+
+.dice-face[data-value="2"] .dice-dot:nth-child(1) { grid-area: 1 / 1; }
+.dice-face[data-value="2"] .dice-dot:nth-child(2) { grid-area: 3 / 3; }
+
+.dice-face[data-value="3"] .dice-dot:nth-child(1) { grid-area: 1 / 1; }
+.dice-face[data-value="3"] .dice-dot:nth-child(2) { grid-area: 2 / 2; }
+.dice-face[data-value="3"] .dice-dot:nth-child(3) { grid-area: 3 / 3; }
+
+.dice-face[data-value="4"] .dice-dot:nth-child(1) { grid-area: 1 / 1; }
+.dice-face[data-value="4"] .dice-dot:nth-child(2) { grid-area: 1 / 3; }
+.dice-face[data-value="4"] .dice-dot:nth-child(3) { grid-area: 3 / 1; }
+.dice-face[data-value="4"] .dice-dot:nth-child(4) { grid-area: 3 / 3; }
+
+.dice-face[data-value="5"] .dice-dot:nth-child(1) { grid-area: 1 / 1; }
+.dice-face[data-value="5"] .dice-dot:nth-child(2) { grid-area: 1 / 3; }
+.dice-face[data-value="5"] .dice-dot:nth-child(3) { grid-area: 2 / 2; }
+.dice-face[data-value="5"] .dice-dot:nth-child(4) { grid-area: 3 / 1; }
+.dice-face[data-value="5"] .dice-dot:nth-child(5) { grid-area: 3 / 3; }
+
+.dice-face[data-value="6"] .dice-dot:nth-child(1) { grid-area: 1 / 1; }
+.dice-face[data-value="6"] .dice-dot:nth-child(2) { grid-area: 1 / 3; }
+.dice-face[data-value="6"] .dice-dot:nth-child(3) { grid-area: 2 / 1; }
+.dice-face[data-value="6"] .dice-dot:nth-child(4) { grid-area: 2 / 3; }
+.dice-face[data-value="6"] .dice-dot:nth-child(5) { grid-area: 3 / 1; }
+.dice-face[data-value="6"] .dice-dot:nth-child(6) { grid-area: 3 / 3; }
+
+@keyframes diceBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* 游戏信息面板 */
+.game-info-panel {
+  padding: 12px 16px;
+  border-top: 1px solid var(--sidebar-border);
+  background: var(--sidebar-header-bg);
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+/* 玩家列表 */
+.game-players {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.game-player {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  background: var(--input-bg);
+  border-radius: 10px;
+  border: 2px solid transparent;
+  transition: all 0.2s;
+}
+
+.game-player.active {
+  border-color: var(--primary);
+  background: rgba(7, 193, 96, 0.1);
+}
+
+.game-player.bankrupt {
+  opacity: 0.5;
+  filter: grayscale(100%);
+}
+
+.game-player-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  border: 2px solid transparent;
+}
+
+.game-player-info {
+  flex: 1;
+}
+
+.game-player-name {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.game-player-money {
+  font-size: 12px;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.game-player-properties {
+  font-size: 11px;
+  color: var(--text-hint);
+}
+
+/* 操作按钮区 */
+.game-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.game-btn {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.2s;
+}
+
+.game-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.game-btn-primary {
+  background: var(--primary);
+  color: #fff;
+  grid-column: span 2;
+}
+
+.game-btn-primary:hover:not(:disabled) {
+  background: #06a050;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(7, 193, 96, 0.3);
+}
+
+.game-btn-secondary {
+  background: var(--tag-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--sidebar-border);
+}
+
+.game-btn-secondary:hover:not(:disabled) {
+  background: var(--sidebar-hover);
+}
+
+/* 游戏弹窗 */
+.game-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.game-modal-content {
+  background: var(--sidebar-bg);
+  padding: 24px;
+  border-radius: 16px;
+  max-width: 320px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+.game-modal-content p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.game-modal-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.game-btn-confirm {
+  background: var(--primary);
+  color: #fff;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.game-btn-cancel {
+  background: var(--tag-bg);
+  color: var(--text-primary);
+  padding: 10px 24px;
+  border: 1px solid var(--sidebar-border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* 骰子动画 */
+@keyframes diceRoll {
+  0% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(90deg) scale(1.1); }
+  50% { transform: rotate(180deg) scale(1); }
+  75% { transform: rotate(270deg) scale(1.1); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+.dice-rolling {
+  animation: diceRoll 0.5s ease-in-out infinite;
+}
+
+/* 浮动游戏按钮（当侧边栏关闭时） */
+.game-float-btn {
+  position: fixed;
+  right: 20px;
+  bottom: 100px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f59e0b, #f97316);
+  color: #fff;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.4);
+  z-index: 150;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.game-float-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(245, 158, 11, 0.5);
+}
+
+.game-float-btn.hidden {
+  display: none;
+}
+
+/* 游戏消息样式 */
+.game-system-msg {
+  background: linear-gradient(90deg, rgba(245, 158, 11, 0.1), rgba(245, 158, 11, 0.05));
+  border-left: 3px solid #f59e0b;
+  padding: 8px 12px;
+  border-radius: 0 8px 8px 0;
+  margin: 8px 0;
+  font-size: 13px;
+}
+
+/* 地图缩放适配 */
+.map-wrapper {
+  overflow: auto;
+  display: flex;
+  justify-content: center;
+  padding: 8px;
+}
+
+@media (max-width: 1400px) {
+  .game-map {
+    transform: scale(0.9);
+    transform-origin: center top;
+  }
+}
+
+@media (max-width: 1200px) {
+  .game-map {
+    transform: scale(0.8);
+  }
+}
+
+/* 移动端适配 */
+@media (max-width: 768px) {
+  .game-sidebar {
+    width: 100%;
+    right: -100%;
+  }
+  
+  .game-map {
+    transform: scale(0.55);
+    transform-origin: center top;
+  }
+  
+  .game-info-panel {
+    max-height: 150px;
+  }
+}
+
+/* 简洁模式 - 只显示状态 */
+.game-status-bar {
+  position: fixed;
+  bottom: 70px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--sidebar-bg);
+  border: 1px solid var(--sidebar-border);
+  border-radius: 20px;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  z-index: 100;
+}
+
+.game-status-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.game-status-item .money {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* 滚动条美化 */
+.game-map-container::-webkit-scrollbar,
+.game-info-panel::-webkit-scrollbar {
+  width: 4px;
+}
+
+.game-map-container::-webkit-scrollbar-thumb,
+.game-info-panel::-webkit-scrollbar-thumb {
+  background: var(--sidebar-border);
+  border-radius: 2px;
+}

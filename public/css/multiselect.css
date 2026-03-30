@@ -1,0 +1,177 @@
+/* ==================== 消息多选功能 ==================== */
+
+/* 多选工具栏 */
+.multi-select-toolbar {
+  position: fixed;
+  bottom: 0;
+  left: var(--sidebar-width);
+  right: 0;
+  background: var(--modal-bg);
+  border-top: 1px solid var(--border-light);
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 500;
+  box-shadow: 0 -4px 16px rgba(0,0,0,0.1);
+  animation: toolbarSlideUp 0.2s ease;
+}
+
+@keyframes toolbarSlideUp {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.multi-select-toolbar.hidden {
+  display: none;
+}
+
+.multi-select-info {
+  font-size: 14px;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.multi-select-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.multi-select-actions .btn-text {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transition: all var(--tr);
+}
+
+.multi-select-actions .btn-text:hover {
+  background: var(--sidebar-hover);
+  color: var(--text-primary);
+}
+
+.multi-select-actions .btn-text:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.multi-select-actions .btn-danger {
+  color: var(--danger);
+}
+
+.multi-select-actions .btn-danger:hover {
+  background: rgba(239, 68, 68, 0.1);
+}
+
+/* 消息复选框 */
+.msg-checkbox {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--text-hint);
+  font-size: 20px;
+  transition: all var(--tr);
+  z-index: 10;
+  background: var(--bg-color);
+  border-radius: 50%;
+}
+
+.message.sent .msg-checkbox {
+  left: auto;
+  right: 8px;
+}
+
+.msg-checkbox:hover {
+  color: var(--primary);
+  background: rgba(7, 193, 96, 0.1);
+}
+
+.message.selected .msg-checkbox {
+  color: var(--primary);
+}
+
+/* 多选模式下的消息样式 */
+.message {
+  position: relative;
+  transition: all var(--tr);
+}
+
+.message.selected {
+  background: rgba(7, 193, 96, 0.08);
+  border-radius: 8px;
+}
+
+.message.selected .message-bubble {
+  box-shadow: 0 0 0 2px var(--primary);
+}
+
+/* 移动端适配 */
+@media (max-width: 768px) {
+  .multi-select-toolbar {
+    left: 0;
+    padding: 10px 12px;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .multi-select-actions {
+    width: 100%;
+    justify-content: space-around;
+  }
+  
+  .msg-checkbox {
+    left: 8px;
+    top: 8px;
+    transform: none;
+  }
+  
+  .message.sent .msg-checkbox {
+    left: auto;
+    right: 8px;
+  }
+  
+  .message.selected {
+    padding-left: 36px;
+  }
+  
+  .message.sent.selected {
+    padding-left: 0;
+    padding-right: 36px;
+  }
+}
+
+/* ==================== 拖动多选选择框 ==================== */
+
+.drag-selection-box {
+  position: absolute;
+  background: rgba(7, 193, 96, 0.1);
+  border: 2px solid var(--primary);
+  border-radius: 4px;
+  pointer-events: none;
+  z-index: 10;
+  box-shadow: 0 0 10px rgba(7, 193, 96, 0.3);
+}
+
+/* 深色主题下的选择框 */
+[data-theme="dark"] .drag-selection-box {
+  background: rgba(7, 193, 96, 0.15);
+  box-shadow: 0 0 15px rgba(7, 193, 96, 0.4);
+}

@@ -1,0 +1,439 @@
+/* =============================================
+   大富翁游戏 v2 - 可移动窗口设计
+   ============================================= */
+
+/* 游戏窗口 - 可拖拽模态框 */
+.game-window {
+  position: fixed;
+  width: 420px;
+  min-height: 500px;
+  background: var(--sidebar-bg);
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3), 0 0 0 1px rgba(0,0,0,0.1);
+  z-index: 500;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.2s, opacity 0.2s;
+  /* 默认居中 */
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.game-window.hidden {
+  display: none;
+}
+
+.game-window.minimized {
+  transform: translate(-50%, -50%) scale(0.1);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.game-window.dragging {
+  opacity: 0.9;
+  transform: scale(1.02);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+}
+
+/* 标题栏 - 可拖拽区域 */
+.game-window-header {
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #f59e0b 0%, #f97316 100%);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: move;
+  user-select: none;
+  border-radius: 16px 16px 0 0;
+}
+
+.game-window-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.game-window-title i {
+  font-size: 20px;
+}
+
+.game-window-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.game-window-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.game-window-btn:hover {
+  background: rgba(255,255,255,0.3);
+  transform: scale(1.1);
+}
+
+/* 游戏内容区 */
+.game-window-body {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  background: var(--chat-bg);
+}
+
+/* 游戏状态栏 - 聊天区顶部 */
+.game-status-bar {
+  position: sticky;
+  top: 0;
+  background: linear-gradient(90deg, rgba(245, 158, 11, 0.95), rgba(249, 115, 22, 0.95));
+  color: #fff;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 50;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.game-status-bar.hidden {
+  display: none;
+}
+
+.game-status-players {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.game-status-player {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.game-status-player.active {
+  background: rgba(255,255,255,0.2);
+  padding: 4px 10px;
+  border-radius: 20px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255,255,255,0.4); }
+  50% { box-shadow: 0 0 0 8px rgba(255,255,255,0); }
+}
+
+.game-status-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.game-status-money {
+  font-weight: 700;
+  color: #fef3c7;
+}
+
+.game-status-action {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.game-status-text {
+  font-size: 13px;
+  opacity: 0.95;
+}
+
+.game-status-btn {
+  padding: 6px 14px;
+  background: #fff;
+  color: #f97316;
+  border: none;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.game-status-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* 悬浮球 */
+.game-floating-ball {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f59e0b, #f97316);
+  color: #fff;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(245, 158, 11, 0.5);
+  z-index: 400;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  right: 20px;
+  bottom: 100px;
+}
+
+.game-floating-ball:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 24px rgba(245, 158, 11, 0.6);
+}
+
+.game-floating-ball.hidden {
+  display: none;
+}
+
+.game-floating-ball.my-turn {
+  animation: ballPulse 1s infinite;
+}
+
+@keyframes ballPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.7); }
+  50% { box-shadow: 0 0 0 15px rgba(245, 158, 11, 0); }
+}
+
+.game-floating-hint {
+  position: absolute;
+  top: -30px;
+  background: #fff;
+  color: #333;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  font-weight: 600;
+}
+
+.game-floating-badge {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  min-width: 20px;
+  height: 20px;
+  background: #ef4444;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 5px;
+}
+
+/* 游戏消息样式 */
+.game-message {
+  background: linear-gradient(90deg, rgba(245, 158, 11, 0.1), rgba(249, 115, 22, 0.05));
+  border-left: 3px solid #f59e0b;
+  padding: 8px 12px;
+  margin: 6px 0;
+  border-radius: 0 8px 8px 0;
+  font-size: 13px;
+}
+
+.game-message-dice {
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+/* 地图样式优化 */
+.game-map-v2 {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  padding: 12px;
+  background: rgba(0,0,0,0.05);
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.map-cell-v2 {
+  aspect-ratio: 1;
+  background: #fff;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.2s;
+  padding: 4px;
+}
+
+.map-cell-v2:hover {
+  border-color: #f59e0b;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.2);
+}
+
+.map-cell-v2.start { border-color: #22c55e; background: #f0fdf4; }
+.map-cell-v2.property { border-color: #3b82f6; background: #eff6ff; }
+.map-cell-v2.event { border-color: #f59e0b; background: #fffbeb; }
+.map-cell-v2.jail { border-color: #ef4444; background: #fef2f2; }
+
+/* 玩家标记 */
+.player-piece {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  position: absolute;
+  transition: all 0.5s ease;
+}
+
+/* 操作按钮区 */
+.game-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.game-control-btn {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.2s;
+}
+
+.game-control-primary {
+  grid-column: span 2;
+  background: linear-gradient(135deg, #f59e0b, #f97316);
+  color: #fff;
+}
+
+.game-control-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(245, 158, 11, 0.4);
+}
+
+.game-control-secondary {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  color: #374151;
+}
+
+.game-control-secondary:hover {
+  background: #f9fafb;
+  border-color: #d1d5db;
+}
+
+/* 玩家列表 */
+.game-player-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.game-player-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background: #fff;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  transition: all 0.2s;
+}
+
+.game-player-item.active {
+  border-color: #f59e0b;
+  background: #fffbeb;
+}
+
+.game-player-rank {
+  width: 24px;
+  height: 24px;
+  background: #f3f4f6;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: #6b7280;
+}
+
+.game-player-rank.top {
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  color: #fff;
+}
+
+/* 拖拽时的遮罩 */
+.drag-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 499;
+  cursor: move;
+  display: none;
+}
+
+.drag-overlay.active {
+  display: block;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .game-window {
+    width: 100vw;
+    height: 100vh;
+    border-radius: 0;
+    left: 0 !important;
+    top: 0 !important;
+    transform: none !important;
+  }
+  
+  .game-floating-ball {
+    right: 16px;
+    bottom: 80px;
+  }
+}

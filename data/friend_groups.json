@@ -1,0 +1,30 @@
+{
+  "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": [
+    {
+      "id": "8a5ad5f5-0231-434a-b08d-57f58bc9e90c",
+      "name": "同学",
+      "friendIds": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744"
+      ]
+    },
+    {
+      "id": "5f6180e7-5ab4-4741-a149-dc3d817b900e",
+      "name": "亲人",
+      "friendIds": [
+        "dd8b87ed-02c3-424f-853c-566e0ba63512",
+        "3a216884-7ac3-475d-a3a2-7727664f5b44"
+      ]
+    },
+    {
+      "id": "4eb2329d-60bb-4021-8431-6f89abb1c1fe",
+      "name": "AI机器人",
+      "friendIds": [
+        "zhipu_ai_bot",
+        "spark_ai_bot",
+        "quen_ai_bot",
+        "image_ai_bot",
+        "minimax_ai_bot"
+      ]
+    }
+  ]
+}

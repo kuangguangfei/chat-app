@@ -1,0 +1,282 @@
+{
+  "user_inventory": {
+    "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+      "items": [
+        {
+          "item_id": "theme_sakura",
+          "acquired_at": 1774208045585,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "theme_winter",
+          "acquired_at": 1774208050086,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "theme_rain",
+          "acquired_at": 1774208054647,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "entrance_fireworks",
+          "acquired_at": 1774208058647,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "entrance_confetti",
+          "acquired_at": 1774208060234,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "entrance_thunder",
+          "acquired_at": 1774208061607,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "entrance_spaceship",
+          "acquired_at": 1774208063247,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "entrance_castle",
+          "acquired_at": 1774208064450,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "entrance_galaxy",
+          "acquired_at": 1774208065606,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "frame_nature_leaf",
+          "acquired_at": 1774208069046,
+          "expires_at": null,
+          "is_active": true
+        },
+        {
+          "item_id": "frame_tiktok_cool",
+          "acquired_at": 1774208070454,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "frame_qq_yellow_diamond",
+          "acquired_at": 1774208071724,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "frame_qq_blue",
+          "acquired_at": 1774208072844,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "frame_qq_cute_cat",
+          "acquired_at": 1774208074044,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "frame_xiaohongshu_red",
+          "acquired_at": 1774208075206,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "bubble_rainbow",
+          "acquired_at": 1774214536634,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "bubble_dark",
+          "acquired_at": 1774214537685,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "bubble_lemon",
+          "acquired_at": 1774214538779,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "bubble_mint",
+          "acquired_at": 1774214539813,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "bubble_sunset",
+          "acquired_at": 1774214540827,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "bubble_starry",
+          "acquired_at": 1774214541962,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "bubble_cloud",
+          "acquired_at": 1774214543121,
+          "expires_at": null,
+          "is_active": true
+        },
+        {
+          "item_id": "bubble_heart",
+          "acquired_at": 1774214544416,
+          "expires_at": null,
+          "is_active": false
+        }
+      ],
+      "active_frame": "nature-leaf",
+      "active_theme": null,
+      "active_entrance": null,
+      "active_bubble": "bubble-cloud"
+    },
+    "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+      "items": [
+        {
+          "item_id": "entrance_confetti",
+          "acquired_at": 1774209016193,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "entrance_spaceship",
+          "acquired_at": 1774209021754,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "theme_winter",
+          "acquired_at": 1774209029552,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "theme_rain",
+          "acquired_at": 1774209030993,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "theme_sakura",
+          "acquired_at": 1774209033726,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "frame_tiktok_cool",
+          "acquired_at": 1774209039782,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "entrance_fireworks",
+          "acquired_at": 1774209044384,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "entrance_castle",
+          "acquired_at": 1774214447914,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "entrance_galaxy",
+          "acquired_at": 1774214450373,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "entrance_thunder",
+          "acquired_at": 1774214451784,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "bubble_cloud",
+          "acquired_at": 1774308261991,
+          "expires_at": null,
+          "is_active": true
+        },
+        {
+          "item_id": "bubble_mint",
+          "acquired_at": 1774308649023,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "wallpaper_sakura_petals",
+          "acquired_at": 1774368746981,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "wallpaper_northern_lights",
+          "acquired_at": 1774368856598,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "wallpaper_autumn_forest",
+          "acquired_at": 1774368886341,
+          "expires_at": null,
+          "is_active": false
+        }
+      ],
+      "active_frame": null,
+      "active_theme": null,
+      "active_entrance": null,
+      "entrance_display_enabled": true,
+      "active_bubble": "bubble-cloud",
+      "active_wallpaper": "wallpaper-autumn-forest"
+    },
+    "93b6263e-7969-4518-b559-8546126547ce": {
+      "items": [
+        {
+          "item_id": "entrance_castle",
+          "acquired_at": 1774210806507,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "entrance_confetti",
+          "acquired_at": 1774210812237,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "theme_winter",
+          "acquired_at": 1774210816350,
+          "expires_at": null,
+          "is_active": false
+        },
+        {
+          "item_id": "frame_xiaohongshu_red",
+          "acquired_at": 1774210955988,
+          "expires_at": null,
+          "is_active": false
+        }
+      ],
+      "active_frame": null,
+      "active_theme": null,
+      "active_entrance": null,
+      "entrance_display_enabled": true
+    }
+  }
+}

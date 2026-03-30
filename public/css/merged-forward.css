@@ -1,0 +1,790 @@
+/* ==================== 合并转发消息样式 ==================== */
+
+/* 合并转发卡片 */
+.merged-forward-card {
+  background: #ffffff;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 12px;
+  padding: 16px;
+  min-width: 260px;
+  max-width: 320px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.merged-forward-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.merged-forward-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  border-color: rgba(102, 126, 234, 0.3);
+  transform: translateY(-2px);
+}
+
+.merged-forward-card:hover::before {
+  opacity: 1;
+}
+
+/* 自己发的消息中的卡片样式 */
+.message.sent .merged-forward-card {
+  background: rgba(255,255,255,0.98);
+  border-color: rgba(0,0,0,0.08);
+  backdrop-filter: blur(10px);
+}
+
+.message.sent .merged-forward-card::before {
+  background: linear-gradient(90deg, #11998e 0%, #38ef7d 100%);
+}
+
+.message.sent .merged-forward-card:hover {
+  border-color: rgba(17, 153, 142, 0.3);
+  box-shadow: 0 4px 16px rgba(17, 153, 142, 0.15);
+}
+
+.merged-forward-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-weight: 600;
+  font-size: 15px;
+  color: #1a1a1a;
+}
+
+.merged-forward-header i {
+  color: #667eea;
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.merged-forward-card:hover .merged-forward-header i {
+  transform: scale(1.1);
+}
+
+.message.sent .merged-forward-header i {
+  color: #69d37c;
+}
+
+.merged-forward-title {
+  color: #1a1a1a;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.message.sent .merged-forward-title {
+  color: #0d0d0d;
+}
+
+.merged-forward-preview {
+  font-size: 13px;
+  color: #666666;
+  line-height: 1.7;
+  margin-bottom: 12px;
+  white-space: pre-line;
+  max-height: 65px;
+  overflow: hidden;
+  opacity: 0.9;
+}
+
+.message.sent .merged-forward-preview {
+  color: #4a4a4a;
+}
+
+.merged-forward-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: #999999;
+  padding-top: 10px;
+  border-top: 1px solid rgba(0,0,0,0.06);
+}
+
+.message.sent .merged-forward-footer {
+  border-top-color: rgba(0,0,0,0.08);
+  color: #888888;
+}
+
+.merged-forward-footer i {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* 暗色主题 */
+[data-theme="dark"] .merged-forward-card {
+  background: #2a2a2a;
+  border-color: rgba(255,255,255,0.1);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+[data-theme="dark"] .merged-forward-card::before {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+[data-theme="dark"] .merged-forward-card:hover {
+  border-color: rgba(102, 126, 234, 0.4);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+}
+
+[data-theme="dark"] .message.sent .merged-forward-card {
+  background: #323232;
+  border-color: rgba(255,255,255,0.08);
+}
+
+[data-theme="dark"] .message.sent .merged-forward-card::before {
+  background: linear-gradient(90deg, #11998e 0%, #38ef7d 100%);
+}
+
+[data-theme="dark"] .message.sent .merged-forward-card:hover {
+  border-color: rgba(56, 239, 125, 0.3);
+}
+
+[data-theme="dark"] .merged-forward-header {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .merged-forward-header i {
+  color: #667eea;
+}
+
+[data-theme="dark"] .message.sent .merged-forward-header i {
+  color: #38ef7d;
+}
+
+[data-theme="dark"] .merged-forward-title {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .message.sent .merged-forward-title {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .merged-forward-preview {
+  color: #b3b3b3;
+}
+
+[data-theme="dark"] .message.sent .merged-forward-preview {
+  color: #cccccc;
+}
+
+[data-theme="dark"] .merged-forward-footer {
+  color: #808080;
+  border-top-color: rgba(255,255,255,0.08);
+}
+
+[data-theme="dark"] .message.sent .merged-forward-footer {
+  border-top-color: rgba(255,255,255,0.1);
+  color: #999999;
+}
+
+/* ==================== 合并转发查看器弹窗 ==================== */
+.merged-forward-viewer-content {
+  width: 520px;
+  max-width: 94vw;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.merged-forward-viewer-body {
+  overflow-y: auto;
+  padding: 16px;
+  background: var(--chat-bg);
+  background-image: var(--chat-bg-pattern);
+  background-size: cover;
+  background-position: center;
+}
+
+[data-theme="dark"] .merged-forward-viewer-body {
+  background: var(--chat-bg);
+}
+
+/* 聊天记录列表 */
+.merged-forward-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* 单条聊天记录 */
+.merged-msg-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+  align-items: flex-start;
+}
+
+.merged-msg-item:last-child {
+  margin-bottom: 0;
+}
+
+.merged-msg-item.sent {
+  flex-direction: row-reverse;
+}
+
+.merged-msg-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(87, 107, 149, 0.12);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.merged-msg-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.merged-msg-avatar i {
+  font-size: 22px;
+  color: var(--accent);
+}
+
+.merged-msg-content {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 75%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.merged-msg-item.sent .merged-msg-content {
+  align-items: flex-end;
+}
+
+.merged-msg-sender {
+  font-size: 13px;
+  font-weight: 500;
+  color: #888888;
+  margin-bottom: 4px;
+}
+
+.merged-msg-item.sent .merged-msg-sender {
+  text-align: right;
+}
+
+/* 消息气泡样式 */
+.merged-msg-bubble {
+  display: inline-block;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+  word-wrap: break-word;
+  max-width: 100%;
+}
+
+/* 文本消息保留气泡 */
+.merged-msg-item .merged-msg-bubble.text-bubble {
+  background: #ffffff;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border-top-left-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.merged-msg-item.sent .merged-msg-bubble.text-bubble {
+  background: #95ec69;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 4px;
+}
+
+.merged-msg-text {
+  font-size: 14px;
+  color: #333333;
+  line-height: 1.6;
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+.merged-msg-item.sent .merged-msg-text {
+  color: #000000;
+}
+
+.merged-msg-time {
+  font-size: 11px;
+  color: var(--text-hint);
+  margin-top: 4px;
+  display: block;
+}
+
+.merged-msg-item.sent .merged-msg-time {
+  text-align: right;
+}
+
+.merged-msg-image {
+  max-width: 200px;
+  max-height: 150px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  display: block;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.merged-msg-image:hover {
+  transform: scale(1.02);
+}
+
+.merged-msg-video {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background: rgba(0,0,0,0.04);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333333;
+  transition: all 0.2s;
+}
+
+.merged-msg-item.sent .merged-msg-video {
+  background: #95ec69;
+    color: #16a34a;
+}
+
+.merged-msg-video:hover {
+  opacity: 0.85;
+}
+
+.merged-msg-video i {
+  font-size: 18px;
+}
+
+.merged-msg-file {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background: rgba(0,0,0,0.04);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.merged-msg-item.sent .merged-msg-file {
+  background: rgba(255,255,255,0.2);
+}
+
+.merged-msg-item.sent .merged-msg-file {
+  background: rgba(255,255,255,0.2);
+}
+
+.merged-msg-file-icon {
+  font-size: 24px;
+  color: var(--primary);
+  opacity: 0.8;
+}
+
+.merged-msg-item.sent .merged-msg-file-icon {
+  color: #fff;
+}
+
+.merged-msg-file-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.merged-msg-file-name {
+  font-size: 13px;
+  color: #333333;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.merged-msg-item.sent .merged-msg-file-name {
+  color: #333333;
+}
+
+.merged-msg-file-size {
+  font-size: 11px;
+  color: #888888;
+  margin-top: 2px;
+}
+
+.merged-msg-item.sent .merged-msg-file-size {
+  color: #888888;
+}
+
+/* 投票消息样式 */
+.merged-msg-vote {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: rgba(0,0,0,0.04);
+  border-radius: 8px;
+  font-size: 13px;
+  color: #333333;
+}
+
+.merged-msg-item.sent .merged-msg-vote {
+  background: #95ec69;
+    color: #16a34a;
+}
+
+.merged-msg-vote i {
+  font-size: 16px;
+}
+
+/* 合并转发消息样式 */
+.merged-msg-forward {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: rgba(0,0,0,0.04);
+  border-radius: 8px;
+  font-size: 13px;
+  color: #333333;
+}
+
+.merged-msg-item.sent .merged-msg-forward {
+  background: rgba(255,255,255,0.2);
+  color: #000000;
+}
+
+.merged-msg-forward i {
+  font-size: 16px;
+}
+
+/* 系统消息样式 */
+.merged-msg-system {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: rgba(0,0,0,0.03);
+  border-radius: 8px;
+  font-size: 12px;
+  color: #888888;
+  font-style: italic;
+}
+
+.merged-msg-item.sent .merged-msg-system {
+  background: rgba(255,255,255,0.15);
+  color: rgba(0,0,0,0.6);
+}
+
+.merged-msg-system i {
+  font-size: 14px;
+}
+
+/* 暗色主题 */
+[data-theme="dark"] .merged-msg-video {
+  background: rgba(255,255,255,0.08);
+  color: #ffffff;
+}
+
+[data-theme="dark"] .merged-msg-item.sent .merged-msg-video {
+  background: rgba(255,255,255,0.15);
+  color: #ffffff;
+}
+
+[data-theme="dark"] .merged-msg-file {
+  background: rgba(255,255,255,0.08);
+}
+
+[data-theme="dark"] .merged-msg-item.sent .merged-msg-file {
+  background: rgba(255,255,255,0.15);
+}
+
+[data-theme="dark"] .merged-msg-file-name {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .merged-msg-item.sent .merged-msg-file-name {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .merged-msg-vote {
+  background: rgba(255,255,255,0.08);
+  color: #ffffff;
+}
+
+[data-theme="dark"] .merged-msg-item.sent .merged-msg-vote {
+  background: rgb(106 243 105 / 15%);
+  color: #2fe167;
+}
+
+[data-theme="dark"] .merged-msg-forward {
+  background: rgba(255,255,255,0.08);
+  color: #ffffff;
+}
+
+[data-theme="dark"] .merged-msg-item.sent .merged-msg-forward {
+  background: rgba(255,255,255,0.15);
+  color: #ffffff;
+}
+
+[data-theme="dark"] .merged-msg-system {
+  background: rgba(255,255,255,0.05);
+  color: #999999;
+}
+
+[data-theme="dark"] .merged-msg-item.sent .merged-msg-system {
+  background: rgba(255,255,255,0.1);
+  color: #999999;
+}
+
+.merged-msg-video i {
+  font-size: 24px;
+}
+
+.merged-msg-file {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+  border-radius: 10px;
+  cursor: pointer;
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+  max-width: 280px;
+  overflow: hidden;
+}
+
+.merged-msg-file:hover {
+  background: linear-gradient(135deg, var(--primary-light) 0%, #e8f5e9 100%);
+  transform: translateY(-1px);
+}
+
+.merged-msg-file i {
+  font-size: 20px;
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.merged-msg-file span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ==================== 暗黑模式适配 ==================== */
+[data-theme="dark"] .merged-forward-card {
+  background: linear-gradient(135deg, #2d2d2d 0%, #1e1e1e 100%);
+  border-color: rgba(255,255,255,0.1);
+}
+
+[data-theme="dark"] .merged-forward-card:hover {
+  border-color: var(--primary);
+}
+
+[data-theme="dark"] .message.sent .merged-forward-card {
+  background: rgba(255,255,255,0.1);
+  border-color: rgba(255,255,255,0.15);
+}
+
+[data-theme="dark"] .merged-forward-viewer-body {
+  background: var(--chat-bg);
+}
+
+[data-theme="dark"] .merged-msg-bubble {
+  background: transparent;
+}
+
+[data-theme="dark"] .merged-msg-item.sent .merged-msg-bubble {
+  background: transparent;
+}
+
+/* 暗色主题下的文本气泡 */
+[data-theme="dark"] .merged-msg-item .merged-msg-bubble.text-bubble {
+  background: #3a3a3a;
+}
+
+[data-theme="dark"] .merged-msg-item.sent .merged-msg-bubble.text-bubble {
+  background: #26d56e;
+}
+
+[data-theme="dark"] .merged-msg-text {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .merged-msg-item.sent .merged-msg-text {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .merged-msg-sender {
+  color: #999999;
+}
+
+[data-theme="dark"] .merged-msg-item.sent .merged-msg-text {
+  color: #fff;
+}
+
+[data-theme="dark"] .merged-msg-video {
+  background: rgba(255,255,255,0.08);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .merged-msg-item.sent .merged-msg-video {
+  background: rgb(106 243 105 / 15%);
+  color: #2fe167;
+}
+
+[data-theme="dark"] .merged-msg-file {
+  background: rgba(255,255,255,0.08);
+}
+
+[data-theme="dark"] .merged-msg-item.sent .merged-msg-file {
+  background: rgba(255,255,255,0.15);
+}
+
+[data-theme="dark"] .merged-msg-file-name {
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .merged-msg-item.sent .merged-msg-file-name {
+  color: #fff;
+}
+
+/* ==================== 移动端适配 ==================== */
+@media (max-width: 768px) {
+  .merged-forward-card {
+    min-width: 200px;
+    max-width: 260px;
+    padding: 12px 14px;
+  }
+  
+  .merged-forward-viewer-content {
+    width: 95vw;
+    max-height: 80vh;
+    margin: 10px;
+  }
+  
+  .merged-forward-viewer-body {
+    padding: 16px;
+  }
+  
+  .merged-msg-image {
+    max-width: 180px;
+    max-height: 140px;
+  }
+  
+  .merged-msg-avatar {
+    width: 32px;
+    height: 32px;
+    font-size: 12px;
+  }
+  
+  .merged-msg-text {
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+  
+  .merged-msg-video,
+  .merged-msg-file {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+}
+
+/* 滚动条美化 */
+.merged-forward-viewer-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.merged-forward-viewer-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.merged-forward-viewer-body::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0.15);
+  border-radius: 3px;
+}
+
+.merged-forward-viewer-body::-webkit-scrollbar-thumb:hover {
+  background: rgba(0,0,0,0.25);
+}
+
+/* ==================== 投票结果弹窗样式 ==================== */
+.vote-result-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.vote-result-option {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.vote-option-text {
+  font-size: 14px;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.vote-option-bar {
+  height: 8px;
+  background: rgba(0,0,0,0.06);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.vote-option-progress {
+  height: 100%;
+  background: #333333;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+[data-theme="dark"] .vote-option-progress {
+  background: #ffffff;
+}
+
+.vote-option-count {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.vote-result-total {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-light);
+  font-size: 13px;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vote-result-total i {
+  color: var(--primary);
+}
+
+[data-theme="dark"] .merged-forward-viewer-body::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.15);
+}
+
+[data-theme="dark"] .merged-forward-viewer-body::-webkit-scrollbar-thumb:hover {
+  background: rgba(255,255,255,0.25);
+}

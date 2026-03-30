@@ -1,0 +1,2469 @@
+{
+  "user_coins": {
+    "userId": {
+      "balance": 1000,
+      "totalEarned": 1000,
+      "totalSpent": 0,
+      "dailyBonus": {
+        "lastBonusDate": 0,
+        "consecutiveDays": 0
+      },
+      "earningsLog": [
+        {
+          "type": "daily_login",
+          "amount": 100,
+          "timestamp": 1234567890,
+          "description": "每日登录奖励"
+        }
+      ],
+      "spendingLog": []
+    },
+    "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+      "balance": 99998684221544,
+      "totalEarned": 369374966,
+      "totalSpent": 2111336511,
+      "dailyBonus": {
+        "lastBonusDate": 1774713600000,
+        "consecutiveDays": 1
+      },
+      "earningsLog": [
+        {
+          "type": "initial",
+          "amount": 100,
+          "timestamp": 1774105034648,
+          "description": "初始注册奖励"
+        },
+        {
+          "type": "daily_login",
+          "amount": 100,
+          "timestamp": 1774124770480,
+          "description": "每日签到奖励(连续1天)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 149372832,
+          "timestamp": 1774126264663,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774126302695,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774126424194,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 5,
+          "timestamp": 1774126512300,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774126540138,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 5,
+          "timestamp": 1774126544855,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 28,
+          "timestamp": 1774126591822,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774126609574,
+          "description": "抢红包(刘)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774126630411,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 32,
+          "timestamp": 1774126635578,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774126663102,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774126666155,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774126669322,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774126673156,
+          "description": "抢红包(刘)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774126676571,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774126685131,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 72,
+          "timestamp": 1774127545458,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 20000000,
+          "timestamp": 1774127644334,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774138278655,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774138285775,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774138291431,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 3,
+          "timestamp": 1774138741030,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774138743029,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 0,
+          "timestamp": 1774140222354,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "reverse_red_packet_income",
+          "amount": 35,
+          "timestamp": 1774142825373,
+          "description": "张抢了你的反向红包"
+        },
+        {
+          "type": "reverse_red_packet_income",
+          "amount": 74,
+          "timestamp": 1774142859825,
+          "description": "kellen抢了你的反向红包"
+        },
+        {
+          "type": "reverse_red_packet_income",
+          "amount": 49,
+          "timestamp": 1774142902272,
+          "description": "kellen抢了你的反向红包"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 20,
+          "timestamp": 1774142910672,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 88,
+          "timestamp": 1774142940010,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 60,
+          "timestamp": 1774143208618,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 20,
+          "timestamp": 1774143211551,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 75,
+          "timestamp": 1774143214304,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 14,
+          "timestamp": 1774143216352,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 86,
+          "timestamp": 1774143219008,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 54,
+          "timestamp": 1774143661650,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 32,
+          "timestamp": 1774143689040,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 96,
+          "timestamp": 1774143693791,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 61,
+          "timestamp": 1774143846015,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 5,
+          "timestamp": 1774196399755,
+          "description": "红包过期退款(3个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 4,
+          "timestamp": 1774196399755,
+          "description": "红包过期退款(2个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 4,
+          "timestamp": 1774196399755,
+          "description": "红包过期退款(2个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 8,
+          "timestamp": 1774196399755,
+          "description": "红包过期退款(4个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 7,
+          "timestamp": 1774196399755,
+          "description": "红包过期退款(4个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 7,
+          "timestamp": 1774196399755,
+          "description": "红包过期退款(4个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 2,
+          "timestamp": 1774196399755,
+          "description": "红包过期退款(2个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 4,
+          "timestamp": 1774196399755,
+          "description": "红包过期退款(2个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 8,
+          "timestamp": 1774196399755,
+          "description": "红包过期退款(4个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 6,
+          "timestamp": 1774196399755,
+          "description": "红包过期退款(3个未领取)"
+        },
+        {
+          "type": "reverse_red_packet_income",
+          "amount": 14,
+          "timestamp": 1774201456496,
+          "description": "张抢了你的反向红包"
+        },
+        {
+          "type": "reverse_red_packet_income",
+          "amount": 9,
+          "timestamp": 1774201500132,
+          "description": "张抢了你的反向红包"
+        },
+        {
+          "type": "reverse_red_packet_income",
+          "amount": 42,
+          "timestamp": 1774201516843,
+          "description": "kellen抢了你的反向红包"
+        },
+        {
+          "type": "reverse_red_packet_income",
+          "amount": 46,
+          "timestamp": 1774201568322,
+          "description": "kellen抢了你的反向红包"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 100,
+          "timestamp": 1774207321531,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "reverse_red_packet_income",
+          "amount": 33,
+          "timestamp": 1774210872161,
+          "description": "刘抢了你的反向红包"
+        },
+        {
+          "type": "reverse_red_packet_income",
+          "amount": 79,
+          "timestamp": 1774210906383,
+          "description": "刘抢了你的反向红包"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 25,
+          "timestamp": 1774211474651,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 10,
+          "timestamp": 1774211481142,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 71,
+          "timestamp": 1774211559661,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 200000000,
+          "timestamp": 1774211914849,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "reverse_red_packet_income",
+          "amount": 100,
+          "timestamp": 1774212376326,
+          "description": "张抢了你的反向红包"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 366183119,
+          "timestamp": 1774212807749,
+          "description": "红包过期退款(7个未领取)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 29,
+          "timestamp": 1774212882322,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 15,
+          "timestamp": 1774214500034,
+          "description": "红包过期退款(2个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 60000000,
+          "timestamp": 1774214500034,
+          "description": "红包过期退款(3个未领取)"
+        },
+        {
+          "type": "reverse_red_packet_income",
+          "amount": 20,
+          "timestamp": 1774220928719,
+          "description": "李航抢了你的反向红包"
+        },
+        {
+          "type": "daily_login",
+          "amount": 100,
+          "timestamp": 1774290363049,
+          "description": "每日签到奖励(连续1天)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 35,
+          "timestamp": 1774298959499,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 22,
+          "timestamp": 1774303379502,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 32,
+          "timestamp": 1774376233057,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 42,
+          "timestamp": 1774376237017,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "daily_login",
+          "amount": 100,
+          "timestamp": 1774719847270,
+          "description": "每日签到奖励(连续1天)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 50,
+          "timestamp": 1774841033800,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 40,
+          "timestamp": 1774841050224,
+          "description": "抢红包(kellen)"
+        }
+      ],
+      "spendingLog": [
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774105582572,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774105612027,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774105676589,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774105682143,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774105864702,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774105911300,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774105919066,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774106019345,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774106053227,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774106075462,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 1000000000,
+          "timestamp": 1774126213457,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774127542149,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100000000,
+          "timestamp": 1774127635533,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774140250906,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774140264382,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "reverse_red_packet",
+          "amount": 74,
+          "timestamp": 1774142859825,
+          "description": "被kellen的红包坑了"
+        },
+        {
+          "type": "reverse_red_packet",
+          "amount": 49,
+          "timestamp": 1774142902272,
+          "description": "被kellen的红包坑了"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774142936104,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 300,
+          "timestamp": 1774142994138,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774143020209,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774143101994,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774143109864,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774143675357,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774143843479,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774201484269,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "reverse_red_packet",
+          "amount": 42,
+          "timestamp": 1774201516843,
+          "description": "被kellen的红包坑了"
+        },
+        {
+          "type": "reverse_red_packet",
+          "amount": 46,
+          "timestamp": 1774201568322,
+          "description": "被kellen的红包坑了"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 50000,
+          "timestamp": 1774208045585,
+          "description": "购买商品: 樱花飞舞"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 50000,
+          "timestamp": 1774208050086,
+          "description": "购买商品: 雪花纷飞"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 50000,
+          "timestamp": 1774208054647,
+          "description": "购买商品: 雨滴涟漪"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 35000,
+          "timestamp": 1774208058647,
+          "description": "购买商品: 烟花盛宴"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 20000,
+          "timestamp": 1774208060234,
+          "description": "购买商品: 彩带飞扬"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 60000,
+          "timestamp": 1774208061607,
+          "description": "购买商品: 雷霆万钧"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 150000,
+          "timestamp": 1774208063247,
+          "description": "购买商品: 星际战舰"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 200000,
+          "timestamp": 1774208064450,
+          "description": "购买商品: 天空之城"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 180000,
+          "timestamp": 1774208065606,
+          "description": "购买商品: 星河漫步"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 30000,
+          "timestamp": 1774208069046,
+          "description": "购买商品: 自然藤蔓"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 50000,
+          "timestamp": 1774208070454,
+          "description": "购买商品: 抖音炫酷"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 100000,
+          "timestamp": 1774208071724,
+          "description": "购买商品: 贵族黄钻"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 25000,
+          "timestamp": 1774208072844,
+          "description": "购买商品: 青春蓝框"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 30000,
+          "timestamp": 1774208074044,
+          "description": "购买商品: 萌宠猫咪"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 40000,
+          "timestamp": 1774208075206,
+          "description": "购买商品: 文艺红框"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774211554149,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 1000000000,
+          "timestamp": 1774211571660,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774212272465,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774212356074,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774212386725,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774212408839,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774212415538,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774212480275,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774212497332,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774212528446,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774212538652,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774212553024,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774212837437,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774212842824,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774212866951,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774212869243,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774213680140,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774213710899,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 55000,
+          "timestamp": 1774214536634,
+          "description": "购买商品: 彩虹糖果"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 42000,
+          "timestamp": 1774214537685,
+          "description": "购买商品: 暗夜魅影"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 15000,
+          "timestamp": 1774214538779,
+          "description": "购买商品: 柠檬苏打"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 22000,
+          "timestamp": 1774214539813,
+          "description": "购买商品: 薄荷清新"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 38000,
+          "timestamp": 1774214540827,
+          "description": "购买商品: 落日余晖"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 45000,
+          "timestamp": 1774214541962,
+          "description": "购买商品: 星空紫梦"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 18000,
+          "timestamp": 1774214543121,
+          "description": "购买商品: 蓝天白云"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 25000,
+          "timestamp": 1774214544416,
+          "description": "购买商品: 甜心粉泡"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774214797801,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774214816359,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774214896923,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774214903928,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774214907968,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774214914772,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774214920278,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774214946671,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774214952671,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774214959826,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774215181932,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774215194949,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774219615071,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774219618846,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10000000,
+          "timestamp": 1774220999297,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774376108988,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774377255615,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774377390632,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774378933531,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774381496951,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774381524220,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774838505304,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774839879434,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774839880971,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774839902018,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774840874825,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774841032042,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774841043569,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774841057007,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774841062365,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774842778200,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774842783280,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774842787490,
+          "description": "发送红包(群聊)"
+        }
+      ]
+    },
+    "93b6263e-7969-4518-b559-8546126547ce": {
+      "balance": 268706075,
+      "totalEarned": 269016220,
+      "totalSpent": 310212,
+      "dailyBonus": {
+        "lastBonusDate": 0,
+        "consecutiveDays": 0
+      },
+      "earningsLog": [
+        {
+          "type": "initial",
+          "amount": 100,
+          "timestamp": 1774106122380,
+          "description": "初始注册奖励"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 9,
+          "timestamp": 1774201355732,
+          "description": "红包过期退款(4个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 8,
+          "timestamp": 1774201355732,
+          "description": "红包过期退款(4个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 9,
+          "timestamp": 1774201355732,
+          "description": "红包过期退款(4个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 10,
+          "timestamp": 1774201355732,
+          "description": "红包过期退款(5个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 4,
+          "timestamp": 1774201355732,
+          "description": "红包过期退款(3个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 10,
+          "timestamp": 1774201355732,
+          "description": "红包过期退款(5个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 3,
+          "timestamp": 1774201355732,
+          "description": "红包过期退款(3个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 6,
+          "timestamp": 1774201355732,
+          "description": "红包过期退款(4个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 4,
+          "timestamp": 1774201355732,
+          "description": "红包过期退款(3个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 4,
+          "timestamp": 1774201355732,
+          "description": "红包过期退款(3个未领取)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774210696292,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 6,
+          "timestamp": 1774210699111,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 100000000,
+          "timestamp": 1774210779763,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 169016000,
+          "timestamp": 1774210883413,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 9,
+          "timestamp": 1774210893447,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 3,
+          "timestamp": 1774210910717,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 60,
+          "timestamp": 1774210913428,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 40,
+          "timestamp": 1774891411099,
+          "description": "抢红包(张)"
+        }
+      ],
+      "spendingLog": [
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774112481601,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774112486164,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774113173386,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774113179309,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774113205993,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774113210185,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774113803031,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774113829546,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774114072958,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774114092756,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 200000,
+          "timestamp": 1774210806507,
+          "description": "购买商品: 天空之城"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 20000,
+          "timestamp": 1774210812237,
+          "description": "购买商品: 彩带飞扬"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 50000,
+          "timestamp": 1774210816350,
+          "description": "购买商品: 雪花纷飞"
+        },
+        {
+          "type": "reverse_red_packet",
+          "amount": 33,
+          "timestamp": 1774210872161,
+          "description": "被kellen的红包坑了"
+        },
+        {
+          "type": "reverse_red_packet",
+          "amount": 79,
+          "timestamp": 1774210906383,
+          "description": "被kellen的红包坑了"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 40000,
+          "timestamp": 1774210955988,
+          "description": "购买商品: 文艺红框"
+        }
+      ]
+    },
+    "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+      "balance": 434348945,
+      "totalEarned": 535430402,
+      "totalSpent": 101081637,
+      "dailyBonus": {
+        "lastBonusDate": 1774281600000,
+        "consecutiveDays": 1
+      },
+      "earningsLog": [
+        {
+          "type": "initial",
+          "amount": 100,
+          "timestamp": 1774114137434,
+          "description": "初始注册奖励"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774114750530,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774115176343,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774115238317,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774115253393,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774116073495,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774116081695,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774116089014,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 3,
+          "timestamp": 1774116094815,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 6,
+          "timestamp": 1774116100299,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774116115695,
+          "description": "抢红包(刘)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 5,
+          "timestamp": 1774116120899,
+          "description": "抢红包(刘)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 6,
+          "timestamp": 1774116126814,
+          "description": "抢红包(刘)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774116130334,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 5,
+          "timestamp": 1774116139181,
+          "description": "抢红包(刘)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774116151972,
+          "description": "抢红包(刘)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774116198104,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 4,
+          "timestamp": 1774116202580,
+          "description": "抢红包(刘)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774116211034,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774116215874,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774116219251,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 4,
+          "timestamp": 1774116229573,
+          "description": "抢红包(刘)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774116233375,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "daily_login",
+          "amount": 100,
+          "timestamp": 1774116666761,
+          "description": "每日签到奖励(连续1天)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774116710500,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 3,
+          "timestamp": 1774116717231,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 3,
+          "timestamp": 1774116748812,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774116752132,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 3,
+          "timestamp": 1774118073365,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774118146410,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 28,
+          "timestamp": 1774119768051,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 6,
+          "timestamp": 1774119823293,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 10,
+          "timestamp": 1774119878814,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 10,
+          "timestamp": 1774120115614,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774120379924,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 10,
+          "timestamp": 1774120511965,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 10,
+          "timestamp": 1774120680121,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774121085399,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774122330195,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774123537208,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 315428049,
+          "timestamp": 1774126227507,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 4,
+          "timestamp": 1774128216995,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 20000000,
+          "timestamp": 1774137222026,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": -1,
+          "timestamp": 1774140198660,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 100,
+          "timestamp": 1774140277018,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 16,
+          "timestamp": 1774140307622,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": -2,
+          "timestamp": 1774142547979,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 6,
+          "timestamp": 1774142943455,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774143223103,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 12,
+          "timestamp": 1774143225776,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 72,
+          "timestamp": 1774143229130,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 60,
+          "timestamp": 1774143237495,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 20,
+          "timestamp": 1774143239479,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 23,
+          "timestamp": 1774143667277,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 48,
+          "timestamp": 1774143684119,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774143697675,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 35,
+          "timestamp": 1774143875378,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 2,
+          "timestamp": 1774201355732,
+          "description": "红包过期退款(1个未领取)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 75,
+          "timestamp": 1774201503601,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 2,
+          "timestamp": 1774204955743,
+          "description": "红包过期退款(2个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 10,
+          "timestamp": 1774204955743,
+          "description": "红包过期退款(5个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 68,
+          "timestamp": 1774204955743,
+          "description": "红包过期退款(4个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 98,
+          "timestamp": 1774204955743,
+          "description": "红包过期退款(1个未领取)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 59,
+          "timestamp": 1774210730113,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 29,
+          "timestamp": 1774210739572,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 200000000,
+          "timestamp": 1774211576614,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 14,
+          "timestamp": 1774211580984,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 41,
+          "timestamp": 1774212294949,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 100,
+          "timestamp": 1774212358525,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 100,
+          "timestamp": 1774212388579,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 30,
+          "timestamp": 1774212558962,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 100,
+          "timestamp": 1774212849475,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 23,
+          "timestamp": 1774212852795,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 19,
+          "timestamp": 1774213903471,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 68,
+          "timestamp": 1774214938002,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 100,
+          "timestamp": 1774218908266,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 100,
+          "timestamp": 1774218911554,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 5,
+          "timestamp": 1774308076300,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 100,
+          "timestamp": 1774308209036,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "daily_login",
+          "amount": 100,
+          "timestamp": 1774354284355,
+          "description": "每日签到奖励(连续1天)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 42,
+          "timestamp": 1774355307997,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 100,
+          "timestamp": 1774843161221,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 100,
+          "timestamp": 1774843164243,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 100,
+          "timestamp": 1774843167163,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 100,
+          "timestamp": 1774843169899,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 100,
+          "timestamp": 1774843172697,
+          "description": "抢红包(kellen)"
+        }
+      ],
+      "spendingLog": [
+        {
+          "type": "send_red_packet",
+          "amount": 1,
+          "timestamp": 1774114160267,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 1,
+          "timestamp": 1774114170676,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 2,
+          "timestamp": 1774114629395,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 1,
+          "timestamp": 1774114676356,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774115706836,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774115741537,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774116732630,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774117449442,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774119876955,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774120112844,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 1,
+          "timestamp": 1774120378071,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774120510246,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774120677516,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 1,
+          "timestamp": 1774121083078,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 1,
+          "timestamp": 1774122057600,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774122314386,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 1,
+          "timestamp": 1774122673218,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100000,
+          "timestamp": 1774128265943,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774136746913,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "reverse_red_packet",
+          "amount": 35,
+          "timestamp": 1774142825373,
+          "description": "被kellen的红包坑了"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774143197195,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774143645962,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774143678600,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "reverse_red_packet",
+          "amount": 14,
+          "timestamp": 1774201456496,
+          "description": "被kellen的红包坑了"
+        },
+        {
+          "type": "reverse_red_packet",
+          "amount": 9,
+          "timestamp": 1774201500132,
+          "description": "被kellen的红包坑了"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 20000,
+          "timestamp": 1774209016193,
+          "description": "购买商品: 彩带飞扬"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 150000,
+          "timestamp": 1774209021754,
+          "description": "购买商品: 星际战舰"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 50000,
+          "timestamp": 1774209029552,
+          "description": "购买商品: 雪花纷飞"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 50000,
+          "timestamp": 1774209030993,
+          "description": "购买商品: 雨滴涟漪"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 50000,
+          "timestamp": 1774209033726,
+          "description": "购买商品: 樱花飞舞"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 50000,
+          "timestamp": 1774209039782,
+          "description": "购买商品: 抖音炫酷"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 35000,
+          "timestamp": 1774209044383,
+          "description": "购买商品: 烟花盛宴"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774210637058,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774210691019,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100000000,
+          "timestamp": 1774210762629,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774212271517,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "reverse_red_packet",
+          "amount": 100,
+          "timestamp": 1774212376326,
+          "description": "被kellen的红包坑了"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 200000,
+          "timestamp": 1774214447914,
+          "description": "购买商品: 天空之城"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 180000,
+          "timestamp": 1774214450373,
+          "description": "购买商品: 星河漫步"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 60000,
+          "timestamp": 1774214451784,
+          "description": "购买商品: 雷霆万钧"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774219629887,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774219653771,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774219672158,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774308206548,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 18000,
+          "timestamp": 1774308261991,
+          "description": "购买商品: 蓝天白云"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 22000,
+          "timestamp": 1774308649023,
+          "description": "购买商品: 薄荷清新"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774355300590,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 25000,
+          "timestamp": 1774368746981,
+          "description": "购买商品: 樱花飘落"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 55000,
+          "timestamp": 1774368856598,
+          "description": "购买商品: 极光之夜"
+        },
+        {
+          "type": "shop_purchase",
+          "amount": 15000,
+          "timestamp": 1774368886341,
+          "description": "购买商品: 秋日森林"
+        }
+      ]
+    },
+    "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+      "balance": 125,
+      "totalEarned": 287,
+      "totalSpent": 221,
+      "dailyBonus": {
+        "lastBonusDate": 1774108800000,
+        "consecutiveDays": 1
+      },
+      "earningsLog": [
+        {
+          "type": "initial",
+          "amount": 100,
+          "timestamp": 1774114254078,
+          "description": "初始注册奖励"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 4,
+          "timestamp": 1774118311357,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774118315913,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774118320232,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774118322989,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 5,
+          "timestamp": 1774118336224,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774118344548,
+          "description": "抢红包(刘)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774118348993,
+          "description": "抢红包(刘)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774118356251,
+          "description": "抢红包(刘)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774118360509,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "daily_login",
+          "amount": 100,
+          "timestamp": 1774118366684,
+          "description": "每日签到奖励(连续1天)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774118373271,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774118385111,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774118391556,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 42,
+          "timestamp": 1774118412430,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 10,
+          "timestamp": 1774118453382,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774119026187,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774119187705,
+          "description": "抢红包(飞)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 10,
+          "timestamp": 1774122347730,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 2,
+          "timestamp": 1774201355732,
+          "description": "红包过期退款(2个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 4,
+          "timestamp": 1774201355732,
+          "description": "红包过期退款(2个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 8,
+          "timestamp": 1774201355732,
+          "description": "红包过期退款(4个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 2,
+          "timestamp": 1774204955743,
+          "description": "红包过期退款(2个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 8,
+          "timestamp": 1774204955743,
+          "description": "红包过期退款(4个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 8,
+          "timestamp": 1774204955743,
+          "description": "红包过期退款(4个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 6,
+          "timestamp": 1774204955743,
+          "description": "红包过期退款(3个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 6,
+          "timestamp": 1774204955743,
+          "description": "红包过期退款(3个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 6,
+          "timestamp": 1774204955743,
+          "description": "红包过期退款(3个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 2,
+          "timestamp": 1774204955743,
+          "description": "红包过期退款(2个未领取)"
+        },
+        {
+          "type": "red_packet_refund",
+          "amount": 7,
+          "timestamp": 1774207252491,
+          "description": "红包过期退款(2个未领取)"
+        }
+      ],
+      "spendingLog": [
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774114267665,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774114738689,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774114790509,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774115166987,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774115221323,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774115250416,
+          "description": "发送红包(私聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774115271022,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774115285583,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774115302575,
+          "description": "发送红包(群聊)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 100,
+          "timestamp": 1774118408787,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 10,
+          "timestamp": 1774118438541,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 20,
+          "timestamp": 1774119022383,
+          "description": "发送红包(大厅)"
+        },
+        {
+          "type": "send_red_packet",
+          "amount": 1,
+          "timestamp": 1774119185221,
+          "description": "发送红包(大厅)"
+        }
+      ]
+    },
+    "dd8b87ed-02c3-424f-853c-566e0ba63512": {
+      "balance": 10000239,
+      "totalEarned": 10000259,
+      "totalSpent": 20,
+      "dailyBonus": {
+        "lastBonusDate": 1774195200000,
+        "consecutiveDays": 1
+      },
+      "earningsLog": [
+        {
+          "type": "initial",
+          "amount": 100,
+          "timestamp": 1774220700919,
+          "description": "初始注册奖励"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 56,
+          "timestamp": 1774220885142,
+          "description": "抢红包(张)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 2,
+          "timestamp": 1774220887086,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "daily_login",
+          "amount": 100,
+          "timestamp": 1774220939665,
+          "description": "每日签到奖励(连续1天)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 1,
+          "timestamp": 1774220956558,
+          "description": "抢红包(kellen)"
+        },
+        {
+          "type": "grab_red_packet",
+          "amount": 10000000,
+          "timestamp": 1774221001983,
+          "description": "抢红包(kellen)"
+        }
+      ],
+      "spendingLog": [
+        {
+          "type": "reverse_red_packet",
+          "amount": 20,
+          "timestamp": 1774220928719,
+          "description": "被kellen的红包坑了"
+        }
+      ]
+    }
+  }
+}

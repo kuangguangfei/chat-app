@@ -1,0 +1,288 @@
+{
+  "kuang": {
+    "id": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+    "username": "kuang",
+    "password": "$2a$10$DfVx89f97fTThm4EJ2/Csu2S6RT3AA1liDjJHRQDwdC/vTpbWThzi",
+    "nickname": "kellen",
+    "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+    "createdAt": 1773345240860,
+    "likes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79",
+      "80",
+      "81",
+      "82",
+      "83",
+      "84",
+      "85",
+      "86",
+      "87",
+      "88",
+      "89",
+      "90",
+      "91",
+      "92",
+      "93",
+      "94",
+      "95",
+      "96",
+      "97",
+      "98",
+      "99",
+      "100",
+      "3a216884-7ac3-475d-a3a2-7727664f5b44",
+      "93b6263e-7969-4518-b559-8546126547ce"
+    ],
+    "signature": "宇宙的缔造者",
+    "gender": "male",
+    "birthday": "2026-03-21",
+    "godSettings": {
+      "frame": "",
+      "bg": "",
+      "entrance": ""
+    },
+    "banner": "/uploads/1773946768345-ece419ab-4607-4d73-8eed-3637670003e8.jpg",
+    "clearBefore": {
+      "cg": {
+        "e15f973e-d76b-493a-b502-fcf5185e1b95": 1774376265855,
+        "fca201b7-d5ee-4a48-b60b-681cda512a36": 1774376270797
+      },
+      "hall": 1773886713038,
+      "pm": {
+        "93b6263e-7969-4518-b559-8546126547ce_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": 1773932397911,
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": 1774376112904,
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744": 1774725626084
+      }
+    },
+    "minimaxProactive": {
+      "enabled": true,
+      "startHour": 1,
+      "endHour": 13
+    },
+    "minimaxProactiveSentYmd": "2026-03-30"
+  },
+  "zhang": {
+    "id": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+    "username": "zhang",
+    "password": "$2a$10$VYi44ktupCAe73FWg47.duTDK3RUmOYLZ2Gsecw5p1tmYsQuNhr7a",
+    "nickname": "张",
+    "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+    "createdAt": 1773345299663,
+    "likes": [
+      "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "93b6263e-7969-4518-b559-8546126547ce"
+    ],
+    "banner": "/uploads/1773890036206-c55ae9f4-39d3-43d0-9a00-ed84745a7621.jpg",
+    "clearBefore": {
+      "pm": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744": 1774725622490
+      }
+    }
+  },
+  "liu": {
+    "id": "93b6263e-7969-4518-b559-8546126547ce",
+    "username": "liu",
+    "password": "$2a$10$VQ2R5GVdyEB.NGRhDdImbObTVe3FGatAz.S8ID0PYl199BYsuIwlG",
+    "nickname": "刘",
+    "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+    "createdAt": 1773347164280,
+    "likes": [
+      "3a216884-7ac3-475d-a3a2-7727664f5b44",
+      "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+    ],
+    "clearBefore": {
+      "pm": {
+        "3a216884-7ac3-475d-a3a2-7727664f5b44_93b6263e-7969-4518-b559-8546126547ce": 1774053141804,
+        "93b6263e-7969-4518-b559-8546126547ce_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": 1774053171332,
+        "93b6263e-7969-4518-b559-8546126547ce_f936f75b-bbdd-41f2-81c1-e35fad893744": 1773932419395
+      },
+      "hall": 1773932414200,
+      "cg": {
+        "e15f973e-d76b-493a-b502-fcf5185e1b95": 1773932422819
+      }
+    },
+    "banner": "/uploads/1773760711585-6329edf8-7e91-4e39-bbcd-071e98c993fd.jpg",
+    "minimaxProactive": {
+      "enabled": true,
+      "startHour": 20,
+      "endHour": 22
+    },
+    "minimaxProactiveSentYmd": "2026-03-30"
+  },
+  "li": {
+    "id": "3a216884-7ac3-475d-a3a2-7727664f5b44",
+    "username": "li",
+    "password": "$2a$10$feXLVpuK/teHJWLP9.vsM.u1zMceZ.Lff9pCP.iFxQ7ob.Rq9VQaC",
+    "nickname": "李航",
+    "avatar": "/uploads/1773422116413-335fd7b5-54fe-42d2-8ceb-7e6f66df66c2.png",
+    "createdAt": 1773348235054,
+    "likes": [
+      "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "93b6263e-7969-4518-b559-8546126547ce"
+    ],
+    "clearBefore": {
+      "cg": {
+        "e15f973e-d76b-493a-b502-fcf5185e1b95": 1773718978024
+      }
+    }
+  },
+  "long": {
+    "id": "dd8b87ed-02c3-424f-853c-566e0ba63512",
+    "username": "long",
+    "password": "$2a$10$kyP6Q5bePcAksTCDuCg.K.w23EAb5QTCdY9ZmYXYKL4S5Ih0mXr3u",
+    "nickname": "李航",
+    "avatar": "/uploads/1773428022391-50eb7757-ade9-4d0d-844e-6c5f1b4c0b56.png",
+    "createdAt": 1773422768631,
+    "signature": "一个普通的那种人",
+    "gender": "male",
+    "birthday": "2026-03-14",
+    "likes": [
+      "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+    ]
+  },
+  "fei": {
+    "id": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+    "username": "fei",
+    "password": "$2a$10$jvcFF5bbY7x6jR5dV58Lne2FXRDvmE6X8zLDIzXCc.8jQvnA7vrvG",
+    "nickname": "飞",
+    "avatar": "/uploads/1774056445228-1c25941b-4405-4936-9941-d2041c5a1d50.png",
+    "createdAt": 1774056348740,
+    "banner": "/uploads/1774056452272-0a9a8f6c-a18f-4a89-82b1-0c67f4d96452.jpg"
+  },
+  "zhipu_ai_bot": {
+    "id": "zhipu_ai_bot",
+    "username": "ChatGLM",
+    "nickname": "🤖 ChatGLM",
+    "avatar": "/uploads/kimi-avatar.svg",
+    "isBot": true,
+    "createdAt": 1774541800876,
+    "likes": [
+      "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "f936f75b-bbdd-41f2-81c1-e35fad893744"
+    ],
+    "signature": "我是 ChatGLM AI 助手，可以随时找我聊天！添加我为好友，私聊我即可对话，无需@。"
+  },
+  "spark_ai_bot": {
+    "id": "spark_ai_bot",
+    "username": "讯飞星火",
+    "nickname": "🤖 讯飞星火",
+    "avatar": "/uploads/spark-avatar.svg",
+    "signature": "我是讯飞星火 AI 助手，语音能力强、永久免费！添加我为好友，私聊我即可对话，无需@。",
+    "isBot": true,
+    "createdAt": 1774552571990
+  },
+  "quen_ai_bot": {
+    "id": "quen_ai_bot",
+    "username": "Quen",
+    "nickname": "🤖 Quen",
+    "avatar": "/uploads/quen-avatar.svg",
+    "signature": "我是 Quen AI 助手，基于讯飞星火 MaaS 平台！",
+    "isBot": true,
+    "createdAt": 1774559261846,
+    "likes": [
+      "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+    ]
+  },
+  "minimax_ai_bot": {
+    "id": "minimax_ai_bot",
+    "username": "MiniMax",
+    "nickname": "🤖 MiniMax",
+    "avatar": "/uploads/minimax-avatar.svg",
+    "signature": "我是 MiniMax AI 助手，基于 MiniMax-M2.5 模型！添加我为好友，私聊我即可对话，无需@。",
+    "isBot": true,
+    "createdAt": 1774559261847,
+    "likes": [
+      "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+    ]
+  },
+  "image_ai_bot": {
+    "id": "image_ai_bot",
+    "username": "AI画图",
+    "nickname": "🎨 AI画图",
+    "avatar": "/uploads/image-avatar.svg",
+    "signature": "我是 AI 画图助手，描述你想要的图片，我为你生成！",
+    "isBot": true,
+    "createdAt": 1774568699853,
+    "likes": [
+      "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+    ]
+  }
+}

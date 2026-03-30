@@ -1,0 +1,362 @@
+/* ==================== 出场特效样式 ==================== */
+/* 包含：特效选择、出场横幅、群聊入场卡片、互动特效面板、粒子动画等 */
+
+/* -------------------- 特效选择器 -------------------- */
+.effect-picker-grid { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.effect-option {
+  padding: 6px 14px; border-radius: 20px;
+  border: 1.5px solid var(--border-light); cursor: pointer;
+  font-size: 13px; font-weight: 500; color: var(--text-secondary);
+  transition: all var(--tr);
+}
+.effect-option:hover { border-color: var(--primary); color: var(--primary); }
+.effect-option.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+
+/* 顶级特效选项特殊样式 - 星际战舰 */
+.effect-option[data-effect="spaceship"]:hover { 
+  border-color: #00d4ff; 
+  color: #00d4ff; 
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+}
+.effect-option[data-effect="spaceship"].active { 
+  background: linear-gradient(135deg, #00d4ff, #0099ff, #6b4ee6); 
+  border-color: #00d4ff; 
+  color: #fff;
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.5), 0 0 30px rgba(107, 78, 230, 0.3);
+}
+
+/* 顶级特效选项特殊样式 - 天空之城 */
+.effect-option[data-effect="castle"]:hover { 
+  border-color: #ff9ecd; 
+  color: #ff9ecd; 
+  box-shadow: 0 0 10px rgba(255, 158, 205, 0.3);
+}
+.effect-option[data-effect="castle"].active { 
+  background: linear-gradient(135deg, #ffb8e6, #da70d6, #9370db); 
+  border-color: #da70d6; 
+  color: #fff;
+  box-shadow: 0 0 15px rgba(255, 158, 205, 0.5), 0 0 30px rgba(147, 112, 219, 0.3);
+}
+
+/* 顶级特效选项特殊样式 - 星河漫步 */
+.effect-option[data-effect="galaxy"]:hover { 
+  border-color: #9B59B6; 
+  color: #9B59B6; 
+  box-shadow: 0 0 10px rgba(155, 89, 182, 0.3);
+}
+.effect-option[data-effect="galaxy"].active { 
+  background: linear-gradient(135deg, #9B59B6, #3498DB); 
+  border-color: #9B59B6; 
+  color: #fff;
+  box-shadow: 0 0 15px rgba(155, 89, 182, 0.5);
+}
+
+/* -------------------- 互动特效面板 -------------------- */
+.god-interact-panel {
+  position: fixed;
+  background: var(--modal-bg); border: 1px solid var(--border-light);
+  border-radius: var(--radius-md); box-shadow: 0 8px 32px rgba(0,0,0,.18);
+  z-index: 8000; min-width: 180px; overflow: hidden;
+  animation: popUp .15s cubic-bezier(.34,1.56,.64,1);
+}
+.god-interact-panel.bottom-up {
+  animation: popUpBottom .15s cubic-bezier(.34,1.56,.64,1);
+}
+@keyframes popUpBottom {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.god-interact-title {
+  padding: 10px 14px 8px; font-size: 12px; color: var(--text-hint);
+  font-weight: 600; letter-spacing: .5px; border-bottom: 1px solid var(--border-light);
+  display: flex; align-items: center; gap: 6px;
+}
+.god-interact-list { padding: 4px; }
+.god-interact-item {
+  display: flex; align-items: center; gap: 10px;
+  width: 100%; padding: 10px 14px; border: none;
+  background: none; color: var(--text-primary); font-size: 14px;
+  cursor: pointer; border-radius: var(--radius-xs); font-family: inherit;
+  transition: background var(--tr);
+}
+.god-interact-item:hover { background: var(--primary-light); }
+.god-fx-icon { font-size: 18px; width: 22px; text-align: center; }
+
+/* -------------------- 出场横幅 -------------------- */
+.god-entrance-banner {
+  position: fixed; top: 20px; right: 20px;
+  z-index: 9500; pointer-events: none;
+  animation: entranceCardIn .45s cubic-bezier(.34,1.56,.64,1) forwards;
+}
+.god-entrance-banner.god-entrance-out {
+  animation: entranceCardOut .4s ease-in forwards;
+}
+
+@keyframes entranceCardIn {
+  from { transform: translateX(calc(100% + 24px)); opacity: 0; }
+  to   { transform: translateX(0); opacity: 1; }
+}
+@keyframes entranceCardOut {
+  from { transform: translateX(0); opacity: 1; }
+  to   { transform: translateX(calc(100% + 24px)); opacity: 0; }
+}
+
+.god-entrance-card {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 16px;
+  background: rgba(15, 5, 30, 0.82);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(180, 120, 255, .25);
+  border-radius: var(--radius-md);
+  box-shadow: 0 10px 40px rgba(0,0,0,.35), 0 0 0 1px rgba(255,255,255,.06) inset;
+}
+
+.god-entrance-avatar-wrap {
+  width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0;
+  background: linear-gradient(135deg, #7c3aed, #db2777);
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 0 0 2px rgba(180,120,255,.4);
+}
+.god-entrance-avatar-img {
+  width: 100%; height: 100%; object-fit: cover; border-radius: 50%;
+}
+.god-entrance-avatar-fallback {
+  font-size: 20px; color: #fff;
+}
+
+.god-entrance-body { flex: 1; min-width: 0; }
+.god-entrance-name {
+  font-size: 14px; font-weight: 700; color: #fff;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  background: linear-gradient(90deg, #e879f9, #a78bfa, #60a5fa);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.god-entrance-label {
+  font-size: 11px; color: rgba(200,180,255,.6);
+  margin-top: 1px; font-weight: 500;
+}
+.god-entrance-effect {
+  font-size: 12px; color: rgba(255,220,180,.8);
+  margin-top: 3px;
+}
+.god-entrance-crown {
+  font-size: 22px; flex-shrink: 0;
+  animation: crownBob .8s ease-in-out infinite alternate;
+}
+
+@keyframes crownBob {
+  from { transform: translateY(0) rotate(-5deg); }
+  to   { transform: translateY(-3px) rotate(5deg); }
+}
+
+/* -------------------- 互动特效遮罩 -------------------- */
+.interact-overlay {
+  position: fixed; inset: 0; pointer-events: none; z-index: 5000;
+}
+
+/* -------------------- 窗口抖动 -------------------- */
+@keyframes shakeAnim {
+  0%,100%{ transform: translateX(0); }
+  10%    { transform: translateX(-8px) rotate(-.5deg); }
+  20%    { transform: translateX(8px)  rotate(.5deg); }
+  30%    { transform: translateX(-6px); }
+  40%    { transform: translateX(6px); }
+  50%    { transform: translateX(-4px); }
+  60%    { transform: translateX(4px); }
+  70%    { transform: translateX(-2px); }
+  80%    { transform: translateX(2px); }
+}
+.shake-effect { animation: shakeAnim .8s cubic-bezier(.36,.07,.19,.97); }
+
+/* -------------------- 粒子效果 -------------------- */
+.fx-particle {
+  position: fixed; width: 8px; height: 8px; border-radius: 50%;
+  pointer-events: none; z-index: 6000;
+  animation: fxBurst .9s ease-out forwards;
+}
+@keyframes fxBurst {
+  0%   { transform: translate(0,0) scale(1); opacity: 1; }
+  100% { transform: translate(var(--tx,40px), var(--ty,-40px)) scale(0); opacity: 0; }
+}
+.fx-fall {
+  position: fixed; top: -40px; pointer-events: none; z-index: 6000; font-size: 22px;
+  animation: fxFall var(--duration, 2s) var(--delay, 0s) ease-in forwards;
+}
+.fx-confetti {
+  width: 10px; height: 10px; border-radius: 2px;
+  background: hsl(var(--hue, 180), 80%, 60%);
+}
+@keyframes fxFall {
+  0%   { transform: translateY(0) rotate(0); opacity: 1; }
+  100% { transform: translateY(110vh) rotate(720deg); opacity: 0; }
+}
+
+/* -------------------- 群聊入场通知卡片 -------------------- */
+.god-group-entrance-card {
+  position: absolute; top: 12px; right: 12px;
+  z-index: 500; pointer-events: none;
+  animation: entranceCardIn .45s cubic-bezier(.34,1.56,.64,1) forwards;
+}
+.god-group-entrance-card.god-group-card-out {
+  animation: entranceCardOut .4s ease-in forwards;
+}
+.god-group-card-inner {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px;
+  background: rgba(15, 5, 30, 0.82);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(180, 120, 255, .25);
+  border-radius: var(--radius-md);
+  box-shadow: 0 10px 40px rgba(0,0,0,.35), 0 0 0 1px rgba(255,255,255,.06) inset;
+}
+.god-group-card-avatar {
+  width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0;
+  background: linear-gradient(135deg, #7c3aed, #db2777);
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 0 0 2px rgba(180,120,255,.4);
+}
+.god-group-card-body { flex: 1; min-width: 0; }
+.god-group-card-name {
+  font-size: 13px; font-weight: 700; color: #fff;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  background: linear-gradient(90deg, #e879f9, #a78bfa, #60a5fa);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.god-group-card-label {
+  font-size: 10px; color: rgba(200,180,255,.6);
+  margin-top: 1px; font-weight: 500;
+}
+.god-group-card-effect {
+  font-size: 11px; color: rgba(255,220,180,.8); margin-top: 2px;
+}
+.god-group-card-crown {
+  font-size: 20px; flex-shrink: 0;
+  animation: crownBob .8s ease-in-out infinite alternate;
+}
+
+/* -------------------- 余额里程碑庆祝弹窗 -------------------- */
+.balance-celebration-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+.balance-celebration-modal.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.balance-celebration-content {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  border: 2px solid rgba(255, 215, 0, 0.3);
+  border-radius: 24px;
+  padding: 40px 50px;
+  text-align: center;
+  box-shadow: 
+    0 20px 60px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(255, 255, 255, 0.1) inset,
+    0 0 60px rgba(255, 215, 0, 0.2);
+  max-width: 400px;
+  width: 90%;
+  transform: scale(0.8) translateY(20px);
+  transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.balance-celebration-modal.show .balance-celebration-content {
+  transform: scale(1) translateY(0);
+}
+
+.balance-celebration-icon {
+  font-size: 64px;
+  color: #ffd700;
+  margin-bottom: 16px;
+  animation: trophyBounce 1s ease-in-out infinite;
+  text-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+}
+@keyframes trophyBounce {
+  0%, 100% { transform: scale(1) rotate(-5deg); }
+  50% { transform: scale(1.1) rotate(5deg); }
+}
+
+.balance-celebration-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 8px;
+  letter-spacing: 2px;
+}
+
+.balance-celebration-milestone {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  text-shadow: 0 0 20px currentColor;
+  animation: milestoneGlow 2s ease-in-out infinite alternate;
+}
+@keyframes milestoneGlow {
+  from { text-shadow: 0 0 20px currentColor; }
+  to { text-shadow: 0 0 40px currentColor, 0 0 60px currentColor; }
+}
+
+.balance-celebration-amount {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 16px 24px;
+  margin-bottom: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.balance-celebration-label {
+  display: block;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 4px;
+}
+
+.balance-celebration-value {
+  display: block;
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffd700;
+  text-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+.balance-celebration-desc {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 24px;
+}
+
+.balance-celebration-btn {
+  background: linear-gradient(135deg, #ffd700 0%, #ffaa00 100%);
+  border: none;
+  border-radius: 50px;
+  padding: 14px 40px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a2e;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(255, 215, 0, 0.4);
+}
+.balance-celebration-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 30px rgba(255, 215, 0, 0.6);
+}
+.balance-celebration-btn:active {
+  transform: translateY(0);
+}

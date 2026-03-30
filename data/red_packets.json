@@ -1,0 +1,4364 @@
+{
+  "red_packets": {
+    "bfdd7c49-0622-410b-8520-bbde3516c6a3": {
+      "id": "bfdd7c49-0622-410b-8520-bbde3516c6a3",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774105582572,
+      "expireAt": 1774191982572,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 2,
+          "grabbedAt": 1774116073495,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 3,
+          "grabbedAt": 1774138741030,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 5,
+      "refundAt": 1774196399755
+    },
+    "e52e1589-1c25-4116-b5c9-8c5890a1553d": {
+      "id": "e52e1589-1c25-4116-b5c9-8c5890a1553d",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "average",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财",
+      "createdAt": 1774105612027,
+      "expireAt": 1774192012027,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 2,
+          "grabbedAt": 1774116081695,
+          "isLucky": false
+        },
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 2,
+          "grabbedAt": 1774118385111,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 2,
+          "grabbedAt": 1774138743029,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 4,
+      "refundAt": 1774196399755
+    },
+    "d7abc05b-70f4-4006-92cf-e6c7b9299de8": {
+      "id": "d7abc05b-70f4-4006-92cf-e6c7b9299de8",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "average",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774105676589,
+      "expireAt": 1774192076589,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 2,
+          "grabbedAt": 1774116089014,
+          "isLucky": false
+        },
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 2,
+          "grabbedAt": 1774118391556,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 2,
+          "grabbedAt": 1774138278655,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 4,
+      "refundAt": 1774196399755
+    },
+    "b15902c0-36e2-4a08-8162-26c0f0d1602c": {
+      "id": "b15902c0-36e2-4a08-8162-26c0f0d1602c",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774105682143,
+      "expireAt": 1774192082143,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 2,
+          "grabbedAt": 1774116752131,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 8,
+      "refundAt": 1774196399755,
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "16bd7655-6988-4a71-be81-51af44cfa200": {
+      "id": "16bd7655-6988-4a71-be81-51af44cfa200",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774105864702,
+      "expireAt": 1774192264702,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 3,
+          "grabbedAt": 1774116748812,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 7,
+      "refundAt": 1774196399755,
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "a49bd907-500c-483a-ae12-7236ccf7c4c8": {
+      "id": "a49bd907-500c-483a-ae12-7236ccf7c4c8",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774105911300,
+      "expireAt": 1774192311300,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 3,
+          "grabbedAt": 1774116717231,
+          "isLucky": false
+        }
+      },
+      "clicked": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "clickedAt": 1774126640382
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 7,
+      "refundAt": 1774196399755,
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "00e1c035-8725-4b33-a775-cb1f256a9e58": {
+      "id": "00e1c035-8725-4b33-a775-cb1f256a9e58",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774105919066,
+      "expireAt": 1774192319066,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 6,
+          "grabbedAt": 1774116100299,
+          "isLucky": false
+        },
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 1,
+          "grabbedAt": 1774118373271,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 1,
+          "grabbedAt": 1774138285775,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 2,
+      "refundAt": 1774196399755
+    },
+    "23ab929b-932c-4628-b9b0-66830a9cd038": {
+      "id": "23ab929b-932c-4628-b9b0-66830a9cd038",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774106019345,
+      "expireAt": 1774192419345,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 3,
+          "grabbedAt": 1774116094814,
+          "isLucky": false
+        },
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 1,
+          "grabbedAt": 1774118360509,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 2,
+          "grabbedAt": 1774138291431,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 4,
+      "refundAt": 1774196399755
+    },
+    "7862deb3-37a4-406c-92a3-f134f8df2418": {
+      "id": "7862deb3-37a4-406c-92a3-f134f8df2418",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774106053227,
+      "expireAt": 1774192453227,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 2,
+          "grabbedAt": 1774116710500,
+          "isLucky": false
+        }
+      },
+      "clicked": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "clickedAt": 1774126637149
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 8,
+      "refundAt": 1774196399755,
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "e9dfffa3-db58-4408-b121-5ccb8d7efd5d": {
+      "id": "e9dfffa3-db58-4408-b121-5ccb8d7efd5d",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "average",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774106075462,
+      "expireAt": 1774192475462,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 2,
+          "grabbedAt": 1774116233375,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 2,
+          "grabbedAt": 1774126676571,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 6,
+      "refundAt": 1774196399755,
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "ec0d411e-60df-4f2b-9f6b-25e1d3d04d8f": {
+      "id": "ec0d411e-60df-4f2b-9f6b-25e1d3d04d8f",
+      "senderId": "93b6263e-7969-4518-b559-8546126547ce",
+      "senderName": "刘",
+      "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+      "chatType": "private",
+      "chatId": "pm_93b6263e-7969-4518-b559-8546126547ce_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774112481601,
+      "expireAt": 1774198881601,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 1,
+          "grabbedAt": 1774126609574,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 9,
+      "refundAt": 1774201355732,
+      "deletedFor": [
+        "93b6263e-7969-4518-b559-8546126547ce"
+      ]
+    },
+    "c516208e-208b-4e4d-b4b8-3fa63dacbe85": {
+      "id": "c516208e-208b-4e4d-b4b8-3fa63dacbe85",
+      "senderId": "93b6263e-7969-4518-b559-8546126547ce",
+      "senderName": "刘",
+      "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774112486164,
+      "expireAt": 1774198886164,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 2,
+          "grabbedAt": 1774116115695,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 8,
+      "refundAt": 1774201355732
+    },
+    "791aa4c1-cafd-465a-8f54-c278b4d5e489": {
+      "id": "791aa4c1-cafd-465a-8f54-c278b4d5e489",
+      "senderId": "93b6263e-7969-4518-b559-8546126547ce",
+      "senderName": "刘",
+      "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774113173386,
+      "expireAt": 1774199573386,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 1,
+          "grabbedAt": 1774116151972,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 9,
+      "refundAt": 1774201355732
+    },
+    "1a1313b4-fd1e-491f-9c31-83922ca91680": {
+      "id": "1a1313b4-fd1e-491f-9c31-83922ca91680",
+      "senderId": "93b6263e-7969-4518-b559-8546126547ce",
+      "senderName": "刘",
+      "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+      "chatType": "private",
+      "chatId": "pm_3a216884-7ac3-475d-a3a2-7727664f5b44_93b6263e-7969-4518-b559-8546126547ce",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774113179309,
+      "expireAt": 1774199579309,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {},
+      "isRefunded": true,
+      "refundAmount": 10,
+      "refundAt": 1774201355732
+    },
+    "4d63d389-1319-4c98-be2b-7ba621ce659b": {
+      "id": "4d63d389-1319-4c98-be2b-7ba621ce659b",
+      "senderId": "93b6263e-7969-4518-b559-8546126547ce",
+      "senderName": "刘",
+      "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774113205993,
+      "expireAt": 1774199605993,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 5,
+          "grabbedAt": 1774116120899,
+          "isLucky": false
+        },
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 1,
+          "grabbedAt": 1774118356251,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 4,
+      "refundAt": 1774201355732
+    },
+    "a9a3a25c-a9be-4ea4-8a36-3a9943711aaf": {
+      "id": "a9a3a25c-a9be-4ea4-8a36-3a9943711aaf",
+      "senderId": "93b6263e-7969-4518-b559-8546126547ce",
+      "senderName": "刘",
+      "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+      "chatType": "private",
+      "chatId": "pm_3a216884-7ac3-475d-a3a2-7727664f5b44_93b6263e-7969-4518-b559-8546126547ce",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774113210185,
+      "expireAt": 1774199610185,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {},
+      "isRefunded": true,
+      "refundAmount": 10,
+      "refundAt": 1774201355732,
+      "clicked": {
+        "93b6263e-7969-4518-b559-8546126547ce": {
+          "userId": "93b6263e-7969-4518-b559-8546126547ce",
+          "clickedAt": 1774210734382
+        }
+      }
+    },
+    "89f880ca-c310-4e64-b1b4-f68ae272a956": {
+      "id": "89f880ca-c310-4e64-b1b4-f68ae272a956",
+      "senderId": "93b6263e-7969-4518-b559-8546126547ce",
+      "senderName": "刘",
+      "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774113803031,
+      "expireAt": 1774200203031,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 6,
+          "grabbedAt": 1774116126814,
+          "isLucky": false
+        },
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 1,
+          "grabbedAt": 1774118348993,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 3,
+      "refundAt": 1774201355732
+    },
+    "84f588ed-cbe3-410e-9323-935e09be56ef": {
+      "id": "84f588ed-cbe3-410e-9323-935e09be56ef",
+      "senderId": "93b6263e-7969-4518-b559-8546126547ce",
+      "senderName": "刘",
+      "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+      "chatType": "private",
+      "chatId": "pm_93b6263e-7969-4518-b559-8546126547ce_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774113829546,
+      "expireAt": 1774200229546,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 4,
+          "grabbedAt": 1774116202579,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 6,
+      "refundAt": 1774201355732
+    },
+    "25c0c30f-02b8-4090-b6ae-6d5706156ab5": {
+      "id": "25c0c30f-02b8-4090-b6ae-6d5706156ab5",
+      "senderId": "93b6263e-7969-4518-b559-8546126547ce",
+      "senderName": "刘",
+      "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774114072959,
+      "expireAt": 1774200472959,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 5,
+          "grabbedAt": 1774116139181,
+          "isLucky": false
+        },
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 1,
+          "grabbedAt": 1774118344548,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 4,
+      "refundAt": 1774201355732
+    },
+    "4ee3a614-90fc-4706-b9a8-4cfdef4209ee": {
+      "id": "4ee3a614-90fc-4706-b9a8-4cfdef4209ee",
+      "senderId": "93b6263e-7969-4518-b559-8546126547ce",
+      "senderName": "刘",
+      "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774114092756,
+      "expireAt": 1774200492756,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 4,
+          "grabbedAt": 1774116229573,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 2,
+          "grabbedAt": 1774126673155,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 4,
+      "refundAt": 1774201355732,
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "61d74fe7-70fc-4981-b9f4-2ccd9956e3c6": {
+      "id": "61d74fe7-70fc-4981-b9f4-2ccd9956e3c6",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "random",
+      "amount": 1,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774114160267,
+      "expireAt": 1774200560267,
+      "isExpired": true,
+      "isGrabbed": true,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 1,
+          "grabbedAt": 1774126630411,
+          "isLucky": true
+        }
+      },
+      "clicked": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "clickedAt": 1774123134070
+        }
+      },
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "8dc47528-14f0-49e0-89be-08af79268179": {
+      "id": "8dc47528-14f0-49e0-89be-08af79268179",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "random",
+      "amount": 1,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774114170676,
+      "expireAt": 1774200570676,
+      "isExpired": true,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 1,
+          "grabbedAt": 1774118146409,
+          "isLucky": true
+        }
+      },
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "6e876337-c512-4f2b-a80b-3128ca5f1878": {
+      "id": "6e876337-c512-4f2b-a80b-3128ca5f1878",
+      "senderId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+      "senderName": "飞",
+      "avatar": "/uploads/1774056445228-1c25941b-4405-4936-9941-d2041c5a1d50.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774114267666,
+      "expireAt": 1774200667666,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 1,
+          "grabbedAt": 1774116130334,
+          "isLucky": false
+        },
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 5,
+          "grabbedAt": 1774118336223,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 2,
+          "grabbedAt": 1774126302695,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 2,
+      "refundAt": 1774201355732
+    },
+    "b3c7920f-a499-42ff-a17c-290fe2965128": {
+      "id": "b3c7920f-a499-42ff-a17c-290fe2965128",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "private",
+      "chatId": "pm_3a216884-7ac3-475d-a3a2-7727664f5b44_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 2,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774114629395,
+      "expireAt": 1774201029395,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {},
+      "clicked": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "clickedAt": 1774123070155
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 2,
+      "refundAt": 1774201355732,
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744"
+      ]
+    },
+    "45d17499-b9b9-4454-9300-8d756f450ce8": {
+      "id": "45d17499-b9b9-4454-9300-8d756f450ce8",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "average",
+      "amount": 1,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774114676356,
+      "expireAt": 1774201076356,
+      "isExpired": true,
+      "isGrabbed": true,
+      "grabbed": {
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 1,
+          "grabbedAt": 1774118322989,
+          "isLucky": true
+        }
+      },
+      "clicked": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "clickedAt": 1774122034752
+        }
+      }
+    },
+    "3c4a22ed-85b5-4f60-abc7-762d80ec3dde": {
+      "id": "3c4a22ed-85b5-4f60-abc7-762d80ec3dde",
+      "senderId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+      "senderName": "飞",
+      "avatar": "/uploads/1774056445228-1c25941b-4405-4936-9941-d2041c5a1d50.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "average",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774114738689,
+      "expireAt": 1774201138689,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 2,
+          "grabbedAt": 1774114750530,
+          "isLucky": false
+        },
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 2,
+          "grabbedAt": 1774118320232,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 2,
+          "grabbedAt": 1774126424194,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 4,
+      "refundAt": 1774201355732
+    },
+    "c4cefbed-e201-4369-9c92-41bb081ba4b5": {
+      "id": "c4cefbed-e201-4369-9c92-41bb081ba4b5",
+      "senderId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+      "senderName": "飞",
+      "avatar": "/uploads/1774056445228-1c25941b-4405-4936-9941-d2041c5a1d50.png",
+      "chatType": "private",
+      "chatId": "pm_5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774114790509,
+      "expireAt": 1774201190509,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 2,
+          "grabbedAt": 1774116198103,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 8,
+      "refundAt": 1774201355732
+    },
+    "430f33be-4caa-4710-bb1f-0dd8849c91f3": {
+      "id": "430f33be-4caa-4710-bb1f-0dd8849c91f3",
+      "senderId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+      "senderName": "飞",
+      "avatar": "/uploads/1774056445228-1c25941b-4405-4936-9941-d2041c5a1d50.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774115166987,
+      "expireAt": 1774201566987,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 2,
+          "grabbedAt": 1774115176342,
+          "isLucky": false
+        },
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 1,
+          "grabbedAt": 1774118315913,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 5,
+          "grabbedAt": 1774126512300,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 2,
+      "refundAt": 1774204955743
+    },
+    "14029f8a-7150-4a1e-a9a5-09dcbfd97b85": {
+      "id": "14029f8a-7150-4a1e-a9a5-09dcbfd97b85",
+      "senderId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+      "senderName": "飞",
+      "avatar": "/uploads/1774056445228-1c25941b-4405-4936-9941-d2041c5a1d50.png",
+      "chatType": "private",
+      "chatId": "pm_5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774115221323,
+      "expireAt": 1774201621323,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 2,
+          "grabbedAt": 1774115238317,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 8,
+      "refundAt": 1774204955743
+    },
+    "64cb539f-d886-4418-9f38-8cd65f905508": {
+      "id": "64cb539f-d886-4418-9f38-8cd65f905508",
+      "senderId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+      "senderName": "飞",
+      "avatar": "/uploads/1774056445228-1c25941b-4405-4936-9941-d2041c5a1d50.png",
+      "chatType": "private",
+      "chatId": "pm_5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774115250416,
+      "expireAt": 1774201650416,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 2,
+          "grabbedAt": 1774115253393,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 8,
+      "refundAt": 1774204955743
+    },
+    "b8b46226-350f-42ba-8580-32ff64c1c25d": {
+      "id": "b8b46226-350f-42ba-8580-32ff64c1c25d",
+      "senderId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+      "senderName": "飞",
+      "avatar": "/uploads/1774056445228-1c25941b-4405-4936-9941-d2041c5a1d50.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "average",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774115271022,
+      "expireAt": 1774201671022,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 2,
+          "grabbedAt": 1774116219251,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 2,
+          "grabbedAt": 1774126669321,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 6,
+      "refundAt": 1774204955743,
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "90228025-6c59-4c9e-a989-4d667f86d5f9": {
+      "id": "90228025-6c59-4c9e-a989-4d667f86d5f9",
+      "senderId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+      "senderName": "飞",
+      "avatar": "/uploads/1774056445228-1c25941b-4405-4936-9941-d2041c5a1d50.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "average",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774115285583,
+      "expireAt": 1774201685583,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 2,
+          "grabbedAt": 1774116215874,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 2,
+          "grabbedAt": 1774126666154,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 6,
+      "refundAt": 1774204955743,
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "edebe675-79a8-4553-acad-838ff12f5bf2": {
+      "id": "edebe675-79a8-4553-acad-838ff12f5bf2",
+      "senderId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+      "senderName": "飞",
+      "avatar": "/uploads/1774056445228-1c25941b-4405-4936-9941-d2041c5a1d50.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "average",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774115302575,
+      "expireAt": 1774201702575,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 2,
+          "grabbedAt": 1774116211034,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 2,
+          "grabbedAt": 1774126663101,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 6,
+      "refundAt": 1774204955743,
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "9306852c-0fa7-47d9-9f8b-13bb804a9ee4": {
+      "id": "9306852c-0fa7-47d9-9f8b-13bb804a9ee4",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774115706836,
+      "expireAt": 1774202106836,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 3,
+          "grabbedAt": 1774118073365,
+          "isLucky": false
+        },
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 4,
+          "grabbedAt": 1774118311357,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 1,
+          "grabbedAt": 1774126540138,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 2,
+      "refundAt": 1774204955743
+    },
+    "8820b009-e42a-4ca3-a75d-0046dc5788f1": {
+      "id": "8820b009-e42a-4ca3-a75d-0046dc5788f1",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "private",
+      "chatId": "pm_5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "random",
+      "amount": 10,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774115741537,
+      "expireAt": 1774202141537,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {},
+      "clicked": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "clickedAt": 1774126622510
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 10,
+      "refundAt": 1774204955743
+    },
+    "5a5b1e34-f902-41dc-94bc-5064ff1c8e96": {
+      "id": "5a5b1e34-f902-41dc-94bc-5064ff1c8e96",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774116732630,
+      "expireAt": 1774203132630,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 32,
+          "grabbedAt": 1774126635577,
+          "isLucky": false
+        }
+      },
+      "clicked": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "clickedAt": 1774123128187
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 68,
+      "refundAt": 1774204955743,
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "8c54dbc8-fe96-4003-ae9c-344542fbf93b": {
+      "id": "8c54dbc8-fe96-4003-ae9c-344542fbf93b",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "random",
+      "amount": 100,
+      "count": 2,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774117449442,
+      "expireAt": 1774203849442,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 2,
+          "grabbedAt": 1774126685131,
+          "isLucky": false
+        }
+      },
+      "clicked": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "clickedAt": 1774123123958
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 98,
+      "refundAt": 1774204955743,
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "84c45ce1-97bf-4ccd-b091-557d6e876428": {
+      "id": "84c45ce1-97bf-4ccd-b091-557d6e876428",
+      "senderId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+      "senderName": "飞",
+      "avatar": "/uploads/1774056445228-1c25941b-4405-4936-9941-d2041c5a1d50.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774118408788,
+      "expireAt": 1774204808788,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 42,
+          "grabbedAt": 1774118412430,
+          "isLucky": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 28,
+          "grabbedAt": 1774119768050,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 28,
+          "grabbedAt": 1774126591822,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 2,
+      "refundAt": 1774204955743
+    },
+    "02ea7465-04a3-48bd-b68d-0fd0ba5d4c46": {
+      "id": "02ea7465-04a3-48bd-b68d-0fd0ba5d4c46",
+      "senderId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+      "senderName": "飞",
+      "avatar": "/uploads/1774056445228-1c25941b-4405-4936-9941-d2041c5a1d50.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 1,
+      "greeting": "恭",
+      "createdAt": 1774118438541,
+      "expireAt": 1774204838541,
+      "isExpired": true,
+      "isGrabbed": true,
+      "grabbed": {
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 10,
+          "grabbedAt": 1774118453382,
+          "isLucky": true
+        }
+      }
+    },
+    "439e3f98-299d-4b1e-b307-9e4b2433f919": {
+      "id": "439e3f98-299d-4b1e-b307-9e4b2433f919",
+      "senderId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+      "senderName": "飞",
+      "avatar": "/uploads/1774056445228-1c25941b-4405-4936-9941-d2041c5a1d50.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 20,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774119022383,
+      "expireAt": 1774205422383,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 2,
+          "grabbedAt": 1774119026187,
+          "isLucky": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 6,
+          "grabbedAt": 1774119823293,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 5,
+          "grabbedAt": 1774126544855,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 7,
+      "refundAt": 1774207252491
+    },
+    "5dd50fa2-c150-490b-bbef-e9545da4cb62": {
+      "id": "5dd50fa2-c150-490b-bbef-e9545da4cb62",
+      "senderId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+      "senderName": "飞",
+      "avatar": "/uploads/1774056445228-1c25941b-4405-4936-9941-d2041c5a1d50.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 1,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774119185221,
+      "expireAt": 1774205585221,
+      "isExpired": true,
+      "isGrabbed": true,
+      "grabbed": {
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 1,
+          "grabbedAt": 1774119187705,
+          "isLucky": true
+        }
+      }
+    },
+    "971bdcb3-2bd9-452a-b08c-fa6465f777eb": {
+      "id": "971bdcb3-2bd9-452a-b08c-fa6465f777eb",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774119876955,
+      "expireAt": 1774206276955,
+      "isExpired": true,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 10,
+          "grabbedAt": 1774119878813,
+          "isLucky": true
+        }
+      }
+    },
+    "5bcd8887-24f2-463f-8eb0-8ce13899905b": {
+      "id": "5bcd8887-24f2-463f-8eb0-8ce13899905b",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774120112844,
+      "expireAt": 1774206512844,
+      "isExpired": true,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 10,
+          "grabbedAt": 1774120115614,
+          "isLucky": true
+        }
+      }
+    },
+    "207b79ac-6951-4652-8383-fdefebd0ba0f": {
+      "id": "207b79ac-6951-4652-8383-fdefebd0ba0f",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 1,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774120378072,
+      "expireAt": 1774206778072,
+      "isExpired": true,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 1,
+          "grabbedAt": 1774120379924,
+          "isLucky": true
+        }
+      }
+    },
+    "4fade68e-b8c2-430c-a328-cbbbb17837d6": {
+      "id": "4fade68e-b8c2-430c-a328-cbbbb17837d6",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774120510246,
+      "expireAt": 1774206910246,
+      "isExpired": true,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 10,
+          "grabbedAt": 1774120511965,
+          "isLucky": true
+        }
+      }
+    },
+    "2fd04be8-bcbe-454d-b35a-d9f0134f3094": {
+      "id": "2fd04be8-bcbe-454d-b35a-d9f0134f3094",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774120677516,
+      "expireAt": 1774207077516,
+      "isExpired": true,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 10,
+          "grabbedAt": 1774120680121,
+          "isLucky": true
+        }
+      }
+    },
+    "c3abcc7a-6dfe-46e9-befc-fa0e9f38a8c8": {
+      "id": "c3abcc7a-6dfe-46e9-befc-fa0e9f38a8c8",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 1,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774121083079,
+      "expireAt": 1774207483079,
+      "isExpired": true,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 1,
+          "grabbedAt": 1774121085398,
+          "isLucky": true
+        }
+      }
+    },
+    "d1e1ab13-92da-408e-99f3-bc64653ba0b4": {
+      "id": "d1e1ab13-92da-408e-99f3-bc64653ba0b4",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 1,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774122057600,
+      "expireAt": 1774208457600,
+      "isExpired": true,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 1,
+          "grabbedAt": 1774122330195,
+          "isLucky": true
+        }
+      },
+      "clicked": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "clickedAt": 1774122059799
+        },
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "clickedAt": 1774122349878
+        }
+      }
+    },
+    "7d2a491a-f464-460b-8023-971a1c2662dd": {
+      "id": "7d2a491a-f464-460b-8023-971a1c2662dd",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774122314386,
+      "expireAt": 1774208714386,
+      "isExpired": true,
+      "isGrabbed": true,
+      "grabbed": {
+        "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42": {
+          "userId": "5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42",
+          "username": "飞",
+          "amount": 10,
+          "grabbedAt": 1774122347730,
+          "isLucky": true
+        }
+      },
+      "clicked": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "clickedAt": 1774122354491
+        }
+      }
+    },
+    "503b2889-98d4-41c1-b79a-61d3461e5cef": {
+      "id": "503b2889-98d4-41c1-b79a-61d3461e5cef",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 1,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774122673218,
+      "expireAt": 1774209073218,
+      "isExpired": true,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 1,
+          "grabbedAt": 1774123537208,
+          "isLucky": true
+        }
+      }
+    },
+    "8a829284-560f-4e21-894d-7687e40ba5b8": {
+      "id": "8a829284-560f-4e21-894d-7687e40ba5b8",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 1000000000,
+      "count": 10,
+      "greeting": "2026,一路发发发",
+      "createdAt": 1774126213457,
+      "expireAt": 1774212613457,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 315428049,
+          "grabbedAt": 1774126227507,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 149372832,
+          "grabbedAt": 1774126264663,
+          "isLucky": false
+        },
+        "93b6263e-7969-4518-b559-8546126547ce": {
+          "userId": "93b6263e-7969-4518-b559-8546126547ce",
+          "username": "刘",
+          "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+          "amount": 169016000,
+          "grabbedAt": 1774210883413,
+          "isLucky": false,
+          "isReverse": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 366183119,
+      "refundAt": 1774212807749
+    },
+    "500624aa-ce4c-450c-8ba2-fe52e73600ce": {
+      "id": "500624aa-ce4c-450c-8ba2-fe52e73600ce",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774127542149,
+      "expireAt": 1774213942149,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 72,
+          "grabbedAt": 1774127545457,
+          "isLucky": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 4,
+          "grabbedAt": 1774128216995,
+          "isLucky": false
+        },
+        "93b6263e-7969-4518-b559-8546126547ce": {
+          "userId": "93b6263e-7969-4518-b559-8546126547ce",
+          "username": "刘",
+          "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+          "amount": 9,
+          "grabbedAt": 1774210893446,
+          "isLucky": false,
+          "isReverse": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 15,
+      "refundAt": 1774214500034
+    },
+    "b1adfbf9-088b-4c43-8a7c-0372dedc7026": {
+      "id": "b1adfbf9-088b-4c43-8a7c-0372dedc7026",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "fca201b7-d5ee-4a48-b60b-681cda512a36",
+      "type": "average",
+      "amount": 100000000,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774127635534,
+      "expireAt": 1774214035534,
+      "isExpired": true,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 20000000,
+          "grabbedAt": 1774127644333,
+          "isLucky": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 20000000,
+          "grabbedAt": 1774137222026,
+          "isLucky": false
+        }
+      },
+      "isRefunded": true,
+      "refundAmount": 60000000,
+      "refundAt": 1774214500034,
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "e2f66816-6f0e-4486-ad1f-768299ee1b95": {
+      "id": "e2f66816-6f0e-4486-ad1f-768299ee1b95",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100000,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774128265944,
+      "expireAt": 1774992265944,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "clicked": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "clickedAt": 1774128266939
+        }
+      },
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "959e2463-9ac7-48e8-aeca-79cf3308a9a5": {
+      "id": "959e2463-9ac7-48e8-aeca-79cf3308a9a5",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "createdAt": 1774136746913,
+      "expireAt": 1775000746913,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": true,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 100,
+          "grabbedAt": 1774207321531,
+          "isLucky": true,
+          "isReverse": false
+        }
+      },
+      "clicked": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "clickedAt": 1774137252383
+        }
+      },
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "41a72cc1-1493-424f-85b3-e58a0490208c": {
+      "id": "41a72cc1-1493-424f-85b3-e58a0490208c",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "zero",
+      "amount": 0,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774140194023,
+      "expireAt": 1775004194023,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": -1,
+          "grabbedAt": 1774140198659,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 0,
+          "grabbedAt": 1774140222354,
+          "isLucky": false
+        },
+        "93b6263e-7969-4518-b559-8546126547ce": {
+          "userId": "93b6263e-7969-4518-b559-8546126547ce",
+          "username": "刘",
+          "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+          "amount": 79,
+          "grabbedAt": 1774210906382,
+          "isLucky": false,
+          "isReverse": true
+        },
+        "dd8b87ed-02c3-424f-853c-566e0ba63512": {
+          "userId": "dd8b87ed-02c3-424f-853c-566e0ba63512",
+          "username": "李航",
+          "avatar": "/uploads/1773428022391-50eb7757-ade9-4d0d-844e-6c5f1b4c0b56.png",
+          "amount": 20,
+          "grabbedAt": 1774220928718,
+          "isLucky": false,
+          "isReverse": true
+        }
+      }
+    },
+    "707e37c9-f8a2-4f47-ad25-5468119598e9": {
+      "id": "707e37c9-f8a2-4f47-ad25-5468119598e9",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774140250906,
+      "expireAt": 1775004250906,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 16,
+          "grabbedAt": 1774140307622,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 20,
+          "grabbedAt": 1774142910672,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "2d3a8a88-4cee-42c6-a3da-50d1418a4b79": {
+      "id": "2d3a8a88-4cee-42c6-a3da-50d1418a4b79",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "password",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": "666",
+      "isPasswordRedPacket": true,
+      "createdAt": 1774140264382,
+      "expireAt": 1775004264382,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 100,
+          "grabbedAt": 1774140277018,
+          "isLucky": true
+        }
+      },
+      "clicked": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "clickedAt": 1774142907391
+        }
+      }
+    },
+    "441e602a-b611-4889-aa3c-a6724b941b91": {
+      "id": "441e602a-b611-4889-aa3c-a6724b941b91",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "zero",
+      "amount": 0,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774142542809,
+      "expireAt": 1775006542809,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": -2,
+          "grabbedAt": 1774142547979,
+          "isLucky": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 49,
+          "grabbedAt": 1774142902272,
+          "isLucky": false,
+          "isReverse": true
+        }
+      }
+    },
+    "f42241a5-e5b0-4f15-b1ac-2859e4062a38": {
+      "id": "f42241a5-e5b0-4f15-b1ac-2859e4062a38",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "zero",
+      "amount": 0,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774142822196,
+      "expireAt": 1775006822196,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 35,
+          "grabbedAt": 1774142825372,
+          "isLucky": false,
+          "isReverse": true
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 74,
+          "grabbedAt": 1774142859825,
+          "isLucky": false,
+          "isReverse": true
+        }
+      }
+    },
+    "9bbf6417-578f-4e4b-9e4a-2a1c2c5794d1": {
+      "id": "9bbf6417-578f-4e4b-9e4a-2a1c2c5794d1",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "666666666666666666666666",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774142936104,
+      "expireAt": 1775006936104,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 88,
+          "grabbedAt": 1774142940010,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 6,
+          "grabbedAt": 1774142943455,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "93b6263e-7969-4518-b559-8546126547ce": {
+          "userId": "93b6263e-7969-4518-b559-8546126547ce",
+          "username": "刘",
+          "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+          "amount": 3,
+          "grabbedAt": 1774210910716,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "dd8b87ed-02c3-424f-853c-566e0ba63512": {
+          "userId": "dd8b87ed-02c3-424f-853c-566e0ba63512",
+          "username": "李航",
+          "avatar": "/uploads/1773428022391-50eb7757-ade9-4d0d-844e-6c5f1b4c0b56.png",
+          "amount": 1,
+          "grabbedAt": 1774220956558,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "62f30f54-7b89-4f61-8e46-aa615ac6d901": {
+      "id": "62f30f54-7b89-4f61-8e46-aa615ac6d901",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "average",
+      "amount": 300,
+      "count": 5,
+      "greeting": "11111111111111111111",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774142994138,
+      "expireAt": 1775006994138,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 60,
+          "grabbedAt": 1774143208618,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 60,
+          "grabbedAt": 1774143237495,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "93b6263e-7969-4518-b559-8546126547ce": {
+          "userId": "93b6263e-7969-4518-b559-8546126547ce",
+          "username": "刘",
+          "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+          "amount": 60,
+          "grabbedAt": 1774210913427,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "f2020f15-e0fb-445f-9b1d-6adee652d721": {
+      "id": "f2020f15-e0fb-445f-9b1d-6adee652d721",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "average",
+      "amount": 100,
+      "count": 5,
+      "greeting": "111111111111111111111111111111",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774143020209,
+      "expireAt": 1775007020209,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 20,
+          "grabbedAt": 1774143211551,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 20,
+          "grabbedAt": 1774143239479,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "ea850bc4-ab47-4cf1-a957-93690a64e981": {
+      "id": "ea850bc4-ab47-4cf1-a957-93690a64e981",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "6666666666666666666666666666666666666",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774143101994,
+      "expireAt": 1775007101994,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 75,
+          "grabbedAt": 1774143214304,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 12,
+          "grabbedAt": 1774143225776,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "12de35a5-c704-4ae0-9656-c104ade90584": {
+      "id": "12de35a5-c704-4ae0-9656-c104ade90584",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774143109864,
+      "expireAt": 1775007109864,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 14,
+          "grabbedAt": 1774143216351,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 72,
+          "grabbedAt": 1774143229130,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "2c2577f1-335b-429a-9354-519b731ba229": {
+      "id": "2c2577f1-335b-429a-9354-519b731ba229",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774143197195,
+      "expireAt": 1775007197195,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "amount": 86,
+          "grabbedAt": 1774143219007,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "amount": 1,
+          "grabbedAt": 1774143223103,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "1603d663-0203-42da-9624-11ded0f78a74": {
+      "id": "1603d663-0203-42da-9624-11ded0f78a74",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774143645962,
+      "expireAt": 1775007645962,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 54,
+          "grabbedAt": 1774143661650,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 23,
+          "grabbedAt": 1774143667277,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "ec1c18a1-83db-4b92-9f35-5ae69e09c3c0": {
+      "id": "ec1c18a1-83db-4b92-9f35-5ae69e09c3c0",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774143675357,
+      "expireAt": 1775007675357,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 48,
+          "grabbedAt": 1774143684118,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 32,
+          "grabbedAt": 1774143689040,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "67673aa9-06e3-4d26-a60b-cd66a2bcea03": {
+      "id": "67673aa9-06e3-4d26-a60b-cd66a2bcea03",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774143678600,
+      "expireAt": 1775007678600,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 96,
+          "grabbedAt": 1774143693791,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 1,
+          "grabbedAt": 1774143697675,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "501a2a01-5083-4828-96bb-b23a073afdb5": {
+      "id": "501a2a01-5083-4828-96bb-b23a073afdb5",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774143843479,
+      "expireAt": 1775007843479,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 61,
+          "grabbedAt": 1774143846015,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 35,
+          "grabbedAt": 1774143875378,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "df0fd700-1bfa-4447-abd9-8c987d674fc8": {
+      "id": "df0fd700-1bfa-4447-abd9-8c987d674fc8",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "zero",
+      "amount": 0,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774201431849,
+      "expireAt": 1775065431849,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 14,
+          "grabbedAt": 1774201456496,
+          "isLucky": false,
+          "isReverse": true
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 42,
+          "grabbedAt": 1774201516842,
+          "isLucky": false,
+          "isReverse": true
+        },
+        "93b6263e-7969-4518-b559-8546126547ce": {
+          "userId": "93b6263e-7969-4518-b559-8546126547ce",
+          "username": "刘",
+          "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+          "amount": 33,
+          "grabbedAt": 1774210872160,
+          "isLucky": false,
+          "isReverse": true
+        }
+      }
+    },
+    "c0d5b26c-3df6-4cbc-a59a-2d480e92e13a": {
+      "id": "c0d5b26c-3df6-4cbc-a59a-2d480e92e13a",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "zero",
+      "amount": 0,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774201465952,
+      "expireAt": 1775065465952,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 9,
+          "grabbedAt": 1774201500132,
+          "isLucky": false,
+          "isReverse": true
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 46,
+          "grabbedAt": 1774201568322,
+          "isLucky": false,
+          "isReverse": true
+        }
+      }
+    },
+    "10fc3ed2-bd3d-4cb3-8e36-c4433587bc6f": {
+      "id": "10fc3ed2-bd3d-4cb3-8e36-c4433587bc6f",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774201484269,
+      "expireAt": 1775065484269,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 75,
+          "grabbedAt": 1774201503600,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "8f831ad1-7ced-48e9-abcb-71fc4196637a": {
+      "id": "8f831ad1-7ced-48e9-abcb-71fc4196637a",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774210637058,
+      "expireAt": 1775074637058,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "93b6263e-7969-4518-b559-8546126547ce": {
+          "userId": "93b6263e-7969-4518-b559-8546126547ce",
+          "username": "刘",
+          "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+          "amount": 6,
+          "grabbedAt": 1774210699111,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 59,
+          "grabbedAt": 1774210730113,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 25,
+          "grabbedAt": 1774211474650,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "82d40b4b-15d8-4ef6-982b-848460ef583e": {
+      "id": "82d40b4b-15d8-4ef6-982b-848460ef583e",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774210691019,
+      "expireAt": 1775074691019,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "93b6263e-7969-4518-b559-8546126547ce": {
+          "userId": "93b6263e-7969-4518-b559-8546126547ce",
+          "username": "刘",
+          "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+          "amount": 2,
+          "grabbedAt": 1774210696292,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 29,
+          "grabbedAt": 1774210739572,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 10,
+          "grabbedAt": 1774211481142,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "adc4e334-c0d0-4679-8a70-4e979e99b528": {
+      "id": "adc4e334-c0d0-4679-8a70-4e979e99b528",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "private",
+      "chatId": "pm_93b6263e-7969-4518-b559-8546126547ce_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100000000,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774210762629,
+      "expireAt": 1775074762629,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": true,
+      "grabbed": {
+        "93b6263e-7969-4518-b559-8546126547ce": {
+          "userId": "93b6263e-7969-4518-b559-8546126547ce",
+          "username": "刘",
+          "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+          "amount": 100000000,
+          "grabbedAt": 1774210779763,
+          "isLucky": true,
+          "isReverse": false
+        }
+      },
+      "clicked": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "clickedAt": 1774210973068
+        }
+      }
+    },
+    "ba0c7fad-c464-462d-b691-df7e49dc6c6f": {
+      "id": "ba0c7fad-c464-462d-b691-df7e49dc6c6f",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774211554149,
+      "expireAt": 1775075554149,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 71,
+          "grabbedAt": 1774211559661,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 14,
+          "grabbedAt": 1774211580984,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "a31d2bb7-9995-4312-9165-32afe14ad2a4": {
+      "id": "a31d2bb7-9995-4312-9165-32afe14ad2a4",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "average",
+      "amount": 1000000000,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774211571660,
+      "expireAt": 1775075571660,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 200000000,
+          "grabbedAt": 1774211576614,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 200000000,
+          "grabbedAt": 1774211914849,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "1f29ef61-1184-4ea3-800d-dad26ea82fa4": {
+      "id": "1f29ef61-1184-4ea3-800d-dad26ea82fa4",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774212271517,
+      "expireAt": 1775076271517,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "dc266bf3-f6aa-463a-bcca-d7e9df6d121f": {
+      "id": "dc266bf3-f6aa-463a-bcca-d7e9df6d121f",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774212272465,
+      "expireAt": 1775076272465,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 41,
+          "grabbedAt": 1774212294949,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "303e13b9-2adc-4a18-9873-6259e83ea325": {
+      "id": "303e13b9-2adc-4a18-9873-6259e83ea325",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774212356074,
+      "expireAt": 1775076356074,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 100,
+          "grabbedAt": 1774212358524,
+          "isLucky": true,
+          "isReverse": false
+        }
+      },
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "59822440-75af-4a93-b83e-876c16a6df68": {
+      "id": "59822440-75af-4a93-b83e-876c16a6df68",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "zero",
+      "amount": 0,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774212374772,
+      "expireAt": 1775076374772,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 100,
+          "grabbedAt": 1774212376326,
+          "isLucky": true,
+          "isReverse": true
+        }
+      },
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "6def9bdd-493f-443f-86ab-7330248daac5": {
+      "id": "6def9bdd-493f-443f-86ab-7330248daac5",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774212386725,
+      "expireAt": 1775076386725,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 100,
+          "grabbedAt": 1774212388579,
+          "isLucky": true,
+          "isReverse": false
+        }
+      },
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "05854254-4b24-45fe-aa30-968b52a73415": {
+      "id": "05854254-4b24-45fe-aa30-968b52a73415",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774212408839,
+      "expireAt": 1775076408839,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "5382e9a9-80e4-4c37-895f-733f2e6efe64": {
+      "id": "5382e9a9-80e4-4c37-895f-733f2e6efe64",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774212415538,
+      "expireAt": 1775076415538,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 19,
+          "grabbedAt": 1774213903471,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "326c0811-7ab6-466e-bf53-88061ad1b54c": {
+      "id": "326c0811-7ab6-466e-bf53-88061ad1b54c",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774212480275,
+      "expireAt": 1775076480275,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "dd85d5af-c931-42bf-ab00-122bed6ed543": {
+      "id": "dd85d5af-c931-42bf-ab00-122bed6ed543",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774212497332,
+      "expireAt": 1775076497332,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "ac2da129-c93c-41eb-93b9-e253c4c12eb1": {
+      "id": "ac2da129-c93c-41eb-93b9-e253c4c12eb1",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774212528446,
+      "expireAt": 1775076528446,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "01878ac9-d0d3-456b-9743-54078ddce8d9": {
+      "id": "01878ac9-d0d3-456b-9743-54078ddce8d9",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774212538652,
+      "expireAt": 1775076538652,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "d20f3d17-9eeb-4bbd-92f7-a4411eeea2b3": {
+      "id": "d20f3d17-9eeb-4bbd-92f7-a4411eeea2b3",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "password",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": "666",
+      "isPasswordRedPacket": true,
+      "createdAt": 1774212553024,
+      "expireAt": 1775076553024,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 30,
+          "grabbedAt": 1774212558962,
+          "isLucky": false,
+          "isReverse": false
+        }
+      },
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "26cbfb52-48bc-4a2e-a2be-09e406101011": {
+      "id": "26cbfb52-48bc-4a2e-a2be-09e406101011",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774212837437,
+      "expireAt": 1775076837437,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 100,
+          "grabbedAt": 1774212849475,
+          "isLucky": true,
+          "isReverse": false
+        }
+      },
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "c03cc121-6814-437b-9d93-df5021788d85": {
+      "id": "c03cc121-6814-437b-9d93-df5021788d85",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774212842824,
+      "expireAt": 1775076842824,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 23,
+          "grabbedAt": 1774212852795,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "133b6026-1b54-4eaa-928e-2ad2b602476b": {
+      "id": "133b6026-1b54-4eaa-928e-2ad2b602476b",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774212866951,
+      "expireAt": 1775076866951,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "da518347-8fc1-430d-a443-20646cee6c91": {
+      "id": "da518347-8fc1-430d-a443-20646cee6c91",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "fca201b7-d5ee-4a48-b60b-681cda512a36",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774212869243,
+      "expireAt": 1775076869243,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 29,
+          "grabbedAt": 1774212882321,
+          "isLucky": false,
+          "isReverse": false
+        }
+      },
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "d7689b42-f9e9-4a2c-851f-705e5af8f1c2": {
+      "id": "d7689b42-f9e9-4a2c-851f-705e5af8f1c2",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "fca201b7-d5ee-4a48-b60b-681cda512a36",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774213680140,
+      "expireAt": 1775077680140,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 42,
+          "grabbedAt": 1774376237017,
+          "isLucky": false,
+          "isReverse": false
+        }
+      },
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "8d30adb5-0f9f-4796-96c5-1776d12706e3": {
+      "id": "8d30adb5-0f9f-4796-96c5-1776d12706e3",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "fca201b7-d5ee-4a48-b60b-681cda512a36",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774213710899,
+      "expireAt": 1775077710899,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 32,
+          "grabbedAt": 1774376233057,
+          "isLucky": false,
+          "isReverse": false
+        }
+      },
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "0899bc35-6286-47be-b38f-a3811e968b49": {
+      "id": "0899bc35-6286-47be-b38f-a3811e968b49",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774214797802,
+      "expireAt": 1775078797802,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "604e7c93-d37c-4693-aeaf-d96f663a3526": {
+      "id": "604e7c93-d37c-4693-aeaf-d96f663a3526",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774214816359,
+      "expireAt": 1775078816359,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "1068f673-0e3b-4932-a0e5-9b707c73cee5": {
+      "id": "1068f673-0e3b-4932-a0e5-9b707c73cee5",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774214896923,
+      "expireAt": 1775078896923,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 68,
+          "grabbedAt": 1774214938002,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "24595ea7-5e5b-4d44-97c2-aaac1bf8835b": {
+      "id": "24595ea7-5e5b-4d44-97c2-aaac1bf8835b",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774214903928,
+      "expireAt": 1775078903928,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "bc9ad8a1-4bdf-4e11-8fa3-f9299d6e5181": {
+      "id": "bc9ad8a1-4bdf-4e11-8fa3-f9299d6e5181",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774214907968,
+      "expireAt": 1775078907968,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "19b69d21-bcbb-41a5-9b02-5815e1ffdcf3": {
+      "id": "19b69d21-bcbb-41a5-9b02-5815e1ffdcf3",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774214914772,
+      "expireAt": 1775078914772,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "969173cd-18eb-4a57-ab15-ebac7581807f": {
+      "id": "969173cd-18eb-4a57-ab15-ebac7581807f",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774214920278,
+      "expireAt": 1775078920278,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "ef69305c-46dd-4af0-9e31-659a5a53912a": {
+      "id": "ef69305c-46dd-4af0-9e31-659a5a53912a",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774214946671,
+      "expireAt": 1775078946671,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {}
+    },
+    "58083ecb-13af-4f88-9d62-7226b96e4483": {
+      "id": "58083ecb-13af-4f88-9d62-7226b96e4483",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774214952671,
+      "expireAt": 1775078952671,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "clicked": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "clickedAt": 1774215169392
+        }
+      },
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "593ea93f-996d-4665-9c5e-92637f43a182": {
+      "id": "593ea93f-996d-4665-9c5e-92637f43a182",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774214959826,
+      "expireAt": 1775078959826,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "dd8b87ed-02c3-424f-853c-566e0ba63512": {
+          "userId": "dd8b87ed-02c3-424f-853c-566e0ba63512",
+          "username": "李航",
+          "avatar": "/uploads/1773428022391-50eb7757-ade9-4d0d-844e-6c5f1b4c0b56.png",
+          "amount": 2,
+          "grabbedAt": 1774220887086,
+          "isLucky": false,
+          "isReverse": false
+        }
+      },
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "3d1b6b64-a2e4-462f-a5bc-3974fc77cfa5": {
+      "id": "3d1b6b64-a2e4-462f-a5bc-3974fc77cfa5",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774215181932,
+      "expireAt": 1775079181932,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 100,
+          "grabbedAt": 1774218911553,
+          "isLucky": true,
+          "isReverse": false
+        }
+      },
+      "clicked": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "clickedAt": 1774218915600
+        }
+      },
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "f7138d25-4900-474d-886a-976b70db3784": {
+      "id": "f7138d25-4900-474d-886a-976b70db3784",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774215194949,
+      "expireAt": 1775079194949,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 100,
+          "grabbedAt": 1774218908266,
+          "isLucky": true,
+          "isReverse": false
+        }
+      },
+      "clicked": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "clickedAt": 1774218913990
+        }
+      },
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "2660a760-abfd-44bc-8cd4-1b820d7517a3": {
+      "id": "2660a760-abfd-44bc-8cd4-1b820d7517a3",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_93b6263e-7969-4518-b559-8546126547ce_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774219615071,
+      "expireAt": 1775083615071,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "clicked": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "clickedAt": 1774306771325
+        }
+      },
+      "deletedFor": [
+        "93b6263e-7969-4518-b559-8546126547ce"
+      ]
+    },
+    "ab09dcf8-1205-48ef-be08-7cc6946b47c2": {
+      "id": "ab09dcf8-1205-48ef-be08-7cc6946b47c2",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774219618847,
+      "expireAt": 1775083618847,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {}
+    },
+    "c30963d8-3808-455b-ac24-6dc3b713f5e1": {
+      "id": "c30963d8-3808-455b-ac24-6dc3b713f5e1",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774219629887,
+      "expireAt": 1775083629887,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "93b6263e-7969-4518-b559-8546126547ce": {
+          "userId": "93b6263e-7969-4518-b559-8546126547ce",
+          "username": "刘",
+          "avatar": "/uploads/1773596302270-2e13e741-43fe-4a9b-82a3-f36c374a4da7.png",
+          "amount": 40,
+          "grabbedAt": 1774891411098,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "50f984ce-aa1b-465e-ad1f-4038289fd1ed": {
+      "id": "50f984ce-aa1b-465e-ad1f-4038289fd1ed",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774219653771,
+      "expireAt": 1775083653771,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "dd8b87ed-02c3-424f-853c-566e0ba63512": {
+          "userId": "dd8b87ed-02c3-424f-853c-566e0ba63512",
+          "username": "李航",
+          "avatar": "/uploads/1773428022391-50eb7757-ade9-4d0d-844e-6c5f1b4c0b56.png",
+          "amount": 56,
+          "grabbedAt": 1774220885142,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 35,
+          "grabbedAt": 1774298959499,
+          "isLucky": false,
+          "isReverse": false
+        },
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 5,
+          "grabbedAt": 1774308076300,
+          "isLucky": false,
+          "isReverse": false
+        }
+      },
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "681ba2c2-c0fb-43a1-9236-fa5437b0c926": {
+      "id": "681ba2c2-c0fb-43a1-9236-fa5437b0c926",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "group",
+      "chatId": "fca201b7-d5ee-4a48-b60b-681cda512a36",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774219672158,
+      "expireAt": 1775083672158,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 22,
+          "grabbedAt": 1774303379501,
+          "isLucky": false,
+          "isReverse": false
+        }
+      },
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "aa3aada0-9ce0-4581-8359-d12e4186ceae": {
+      "id": "aa3aada0-9ce0-4581-8359-d12e4186ceae",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 10000000,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774220999297,
+      "expireAt": 1775084999297,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": true,
+      "grabbed": {
+        "dd8b87ed-02c3-424f-853c-566e0ba63512": {
+          "userId": "dd8b87ed-02c3-424f-853c-566e0ba63512",
+          "username": "李航",
+          "avatar": "/uploads/1773428022391-50eb7757-ade9-4d0d-844e-6c5f1b4c0b56.png",
+          "amount": 10000000,
+          "grabbedAt": 1774221001983,
+          "isLucky": true,
+          "isReverse": false
+        }
+      },
+      "clicked": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "clickedAt": 1774221008974
+        }
+      }
+    },
+    "0850f692-8b2d-4289-bc54-f74d74e51dd2": {
+      "id": "0850f692-8b2d-4289-bc54-f74d74e51dd2",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774308206548,
+      "expireAt": 1775172206548,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 100,
+          "grabbedAt": 1774308209035,
+          "isLucky": true,
+          "isReverse": false
+        }
+      },
+      "clicked": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "clickedAt": 1774308210918
+        }
+      },
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "4e62c40a-b24b-4a15-b3d1-3a401757b6a3": {
+      "id": "4e62c40a-b24b-4a15-b3d1-3a401757b6a3",
+      "senderId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "senderName": "张",
+      "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774355300590,
+      "expireAt": 1775219300590,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 42,
+          "grabbedAt": 1774355307996,
+          "isLucky": false,
+          "isReverse": false
+        }
+      },
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744"
+      ]
+    },
+    "a2a3b37a-ffa7-4551-968e-547ebcfe5991": {
+      "id": "a2a3b37a-ffa7-4551-968e-547ebcfe5991",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_5dc258b7-cc72-4e9a-b7b2-a4d2cee75d42_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774376108988,
+      "expireAt": 1775240108988,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {}
+    },
+    "aed47b76-7fdc-4ec5-8232-3c1563f46eb4": {
+      "id": "aed47b76-7fdc-4ec5-8232-3c1563f46eb4",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774377255615,
+      "expireAt": 1775241255615,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+        "f936f75b-bbdd-41f2-81c1-e35fad893744"
+      ]
+    },
+    "2b136889-cd9e-473c-a9ca-db7b1371aed3": {
+      "id": "2b136889-cd9e-473c-a9ca-db7b1371aed3",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774377390632,
+      "expireAt": 1775241390632,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "deletedFor": [
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+        "f936f75b-bbdd-41f2-81c1-e35fad893744"
+      ]
+    },
+    "6cb08890-c788-49a5-9a82-825bd6e3be2c": {
+      "id": "6cb08890-c788-49a5-9a82-825bd6e3be2c",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "e15f973e-d76b-493a-b502-fcf5185e1b95",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774378933531,
+      "expireAt": 1775242933531,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "deletedFor": [
+        "f936f75b-bbdd-41f2-81c1-e35fad893744",
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c"
+      ]
+    },
+    "956dc4ba-aa71-44e7-81a4-c2512ca6804d": {
+      "id": "956dc4ba-aa71-44e7-81a4-c2512ca6804d",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_dd8b87ed-02c3-424f-853c-566e0ba63512",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774381496951,
+      "expireAt": 1775245496951,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {}
+    },
+    "898b684b-4dfb-42dd-82af-57b4acb309a9": {
+      "id": "898b684b-4dfb-42dd-82af-57b4acb309a9",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_dd8b87ed-02c3-424f-853c-566e0ba63512",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774381524220,
+      "expireAt": 1775245524220,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {}
+    },
+    "7233d0b2-5639-40e8-84e7-7dcc781c9d4f": {
+      "id": "7233d0b2-5639-40e8-84e7-7dcc781c9d4f",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774838505304,
+      "expireAt": 1775702505304,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 100,
+          "grabbedAt": 1774843172697,
+          "isLucky": true,
+          "isReverse": false
+        }
+      },
+      "clicked": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "clickedAt": 1774838506584
+        }
+      }
+    },
+    "4bc16b28-90f4-4e69-aa49-80835cf90777": {
+      "id": "4bc16b28-90f4-4e69-aa49-80835cf90777",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774839879434,
+      "expireAt": 1775703879434,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 100,
+          "grabbedAt": 1774843169898,
+          "isLucky": true,
+          "isReverse": false
+        }
+      }
+    },
+    "f6d5d54c-0fb4-4777-8861-6a6839251f90": {
+      "id": "f6d5d54c-0fb4-4777-8861-6a6839251f90",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774839880971,
+      "expireAt": 1775703880971,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 100,
+          "grabbedAt": 1774843167162,
+          "isLucky": true,
+          "isReverse": false
+        }
+      }
+    },
+    "a7d8c1c1-2196-4a4d-9870-09be12bb2d86": {
+      "id": "a7d8c1c1-2196-4a4d-9870-09be12bb2d86",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_dd8b87ed-02c3-424f-853c-566e0ba63512",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774839902018,
+      "expireAt": 1775703902018,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {}
+    },
+    "ec4b912d-d43e-4a63-930f-82c354a1234f": {
+      "id": "ec4b912d-d43e-4a63-930f-82c354a1234f",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774840874825,
+      "expireAt": 1775704874825,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 100,
+          "grabbedAt": 1774843164243,
+          "isLucky": true,
+          "isReverse": false
+        }
+      }
+    },
+    "a94c9e38-cfac-4caf-9cf4-affe155cebb7": {
+      "id": "a94c9e38-cfac-4caf-9cf4-affe155cebb7",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "81bc4109-bc09-4409-a322-5be4de103aaa",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774841032042,
+      "expireAt": 1775705032042,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 50,
+          "grabbedAt": 1774841033800,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "9eedbd52-1741-4bd5-936b-34c8cc24b377": {
+      "id": "9eedbd52-1741-4bd5-936b-34c8cc24b377",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "hall",
+      "chatId": "hall",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774841043569,
+      "expireAt": 1775705043569,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "username": "kellen",
+          "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+          "amount": 40,
+          "grabbedAt": 1774841050224,
+          "isLucky": false,
+          "isReverse": false
+        }
+      }
+    },
+    "6e311249-ab42-45d5-a223-8268a24af0e0": {
+      "id": "6e311249-ab42-45d5-a223-8268a24af0e0",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_dd8b87ed-02c3-424f-853c-566e0ba63512",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774841057007,
+      "expireAt": 1775705057007,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {}
+    },
+    "4d62d7a5-5311-4591-8348-97492d3fc5fb": {
+      "id": "4d62d7a5-5311-4591-8348-97492d3fc5fb",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_dd8b87ed-02c3-424f-853c-566e0ba63512",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774841062365,
+      "expireAt": 1775705062365,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "clicked": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "clickedAt": 1774841063112
+        }
+      }
+    },
+    "d85e49fd-40c0-4a77-be16-1ffe8e3ab18d": {
+      "id": "d85e49fd-40c0-4a77-be16-1ffe8e3ab18d",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c_f936f75b-bbdd-41f2-81c1-e35fad893744",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774842778200,
+      "expireAt": 1775706778200,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": true,
+      "grabbed": {
+        "f936f75b-bbdd-41f2-81c1-e35fad893744": {
+          "userId": "f936f75b-bbdd-41f2-81c1-e35fad893744",
+          "username": "张",
+          "avatar": "/uploads/1773422043086-f6087e38-78b1-4fcb-809b-eae5c8bcb2c0.png",
+          "amount": 100,
+          "grabbedAt": 1774843161220,
+          "isLucky": true,
+          "isReverse": false
+        }
+      }
+    },
+    "535d07d5-cca9-444b-a7ad-bf008158559f": {
+      "id": "535d07d5-cca9-444b-a7ad-bf008158559f",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "private",
+      "chatId": "pm_3a216884-7ac3-475d-a3a2-7727664f5b44_a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "type": "average",
+      "amount": 100,
+      "count": 1,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774842783280,
+      "expireAt": 1775706783280,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {},
+      "clicked": {
+        "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c": {
+          "userId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+          "clickedAt": 1774842840454
+        }
+      }
+    },
+    "4325b115-df7c-4433-affd-8947891a6e30": {
+      "id": "4325b115-df7c-4433-affd-8947891a6e30",
+      "senderId": "a641f20a-d9e3-4c7c-b9dd-23ef09bcec5c",
+      "senderName": "kellen",
+      "avatar": "/uploads/1773946715347-7ca7474e-f4f9-48ee-819d-218d52f37029.png",
+      "chatType": "group",
+      "chatId": "81bc4109-bc09-4409-a322-5be4de103aaa",
+      "type": "random",
+      "amount": 100,
+      "count": 5,
+      "greeting": "恭喜发财,大吉大利",
+      "password": null,
+      "isPasswordRedPacket": false,
+      "createdAt": 1774842787490,
+      "expireAt": 1775706787490,
+      "isExpired": false,
+      "isRefunded": false,
+      "isGrabbed": false,
+      "grabbed": {}
+    }
+  }
+}

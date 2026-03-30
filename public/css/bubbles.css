@@ -1,0 +1,380 @@
+/* =============================================
+   卡通气泡样式 - Chat Bubbles
+   ============================================= */
+
+/* =============================================
+   基础气泡样式
+   ============================================= */
+
+/* 甜心粉泡 - 粉色爱心风格 */
+.bubble-heart {
+  background: linear-gradient(135deg, #ffb6c1 0%, #ffc0cb 50%, #ff69b4 100%) !important;
+  border: 2px solid #ff1493 !important;
+  border-radius: 20px 20px 20px 5px !important;
+  box-shadow: 
+    0 3px 15px rgba(255, 105, 180, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3) !important;
+  color: #fff !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2) !important;
+  position: relative;
+}
+
+.bubble-heart::before {
+  content: '💕';
+  position: absolute;
+  top: -8px;
+  right: -5px;
+  font-size: 14px;
+  animation: bubbleFloat 2s ease-in-out infinite;
+}
+
+.message.sent .bubble-heart::after {
+  border-left-color: #ff69b4 !important;
+}
+
+.message.received .bubble-heart::after {
+  border-right-color: #ff69b4 !important;
+}
+
+/* 蓝天白云 - 清新天空风格 */
+.bubble-cloud {
+  background: linear-gradient(180deg, #87ceeb 0%, #e0f6ff 50%, #f0f8ff 100%) !important;
+  border: 2px solid #87ceeb !important;
+  border-radius: 25px 25px 5px 25px !important;
+  box-shadow: 
+    0 4px 15px rgba(135, 206, 235, 0.4),
+    inset 0 -2px 5px rgba(255, 255, 255, 0.5) !important;
+  color: #2c5aa0 !important;
+  position: relative;
+}
+
+.bubble-cloud::before {
+  content: '☁️';
+  position: absolute;
+  top: -10px;
+  left: 10px;
+  font-size: 16px;
+  opacity: 0.8;
+  animation: cloudFloat 3s ease-in-out infinite;
+}
+
+.message.sent .bubble-cloud::after {
+  border-left-color: #87ceeb !important;
+}
+
+.message.received .bubble-cloud::after {
+  border-right-color: #87ceeb !important;
+}
+
+/* 星空紫梦 - 梦幻星空风格 */
+.bubble-starry {
+  background: 
+    linear-gradient(135deg, rgba(75, 0, 130, 0.95) 0%, rgba(138, 43, 226, 0.9) 50%, rgba(147, 112, 219, 0.95) 100%),
+    radial-gradient(2px 2px at 20% 30%, rgba(255, 255, 255, 0.8), transparent),
+    radial-gradient(1px 1px at 60% 70%, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(2px 2px at 80% 20%, rgba(255, 255, 255, 0.9), transparent),
+    radial-gradient(1px 1px at 40% 80%, rgba(255, 255, 255, 0.7), transparent) !important;
+  border: 2px solid #9370db !important;
+  border-radius: 18px !important;
+  box-shadow: 
+    0 0 20px rgba(138, 43, 226, 0.5),
+    0 4px 15px rgba(75, 0, 130, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2) !important;
+  color: #fff !important;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5) !important;
+  position: relative;
+  animation: starTwinkle 3s ease-in-out infinite;
+}
+
+.bubble-starry::before {
+  content: '✨';
+  position: absolute;
+  top: -8px;
+  right: 8px;
+  font-size: 14px;
+  animation: starGlow 2s ease-in-out infinite;
+}
+
+.message.sent .bubble-starry::after {
+  border-left-color: #8a2be2 !important;
+}
+
+.message.received .bubble-starry::after {
+  border-right-color: #8a2be2 !important;
+}
+
+/* 柠檬苏打 - 活力柠檬风格 */
+.bubble-lemon {
+  background: linear-gradient(135deg, #fffacd 0%, #ffffe0 30%, #ffd700 100%) !important;
+  border: 2px solid #ffd700 !important;
+  border-radius: 22px 22px 22px 8px !important;
+  box-shadow: 
+    0 3px 15px rgba(255, 215, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5) !important;
+  color: #8b7508 !important;
+  position: relative;
+}
+
+.bubble-lemon::before {
+  content: '🍋';
+  position: absolute;
+  top: -8px;
+  right: -2px;
+  font-size: 14px;
+  animation: lemonBounce 2s ease-in-out infinite;
+}
+
+.message.sent .bubble-lemon::after {
+  border-left-color: #ffd700 !important;
+}
+
+.message.received .bubble-lemon::after {
+  border-right-color: #ffd700 !important;
+}
+
+/* 薄荷清新 - 清新薄荷风格 */
+.bubble-mint {
+  background: linear-gradient(135deg, #f0fff0 0%, #98fb98 50%, #90ee90 100%) !important;
+  border: 2px solid #3cb371 !important;
+  border-radius: 20px 20px 5px 20px !important;
+  box-shadow: 
+    0 3px 15px rgba(60, 179, 113, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4) !important;
+  color: #2e8b57 !important;
+  position: relative;
+}
+
+.bubble-mint::before {
+  content: '🌿';
+  position: absolute;
+  top: -8px;
+  left: 8px;
+  font-size: 14px;
+  animation: leafSway 2.5s ease-in-out infinite;
+}
+
+.message.sent .bubble-mint::after {
+  border-left-color: #90ee90 !important;
+}
+
+.message.received .bubble-mint::after {
+  border-right-color: #90ee90 !important;
+}
+
+/* 落日余晖 - 温暖日落风格 */
+.bubble-sunset {
+  background: linear-gradient(135deg, #ff7f50 0%, #ff6347 30%, #ff4500 60%, #ff8c00 100%) !important;
+  border: 2px solid #ff6347 !important;
+  border-radius: 25px 5px 25px 25px !important;
+  box-shadow: 
+    0 4px 20px rgba(255, 99, 71, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3) !important;
+  color: #fff !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !important;
+  position: relative;
+}
+
+.bubble-sunset::before {
+  content: '🌅';
+  position: absolute;
+  top: -10px;
+  right: 5px;
+  font-size: 16px;
+  animation: sunsetGlow 2.5s ease-in-out infinite;
+}
+
+.message.sent .bubble-sunset::after {
+  border-left-color: #ff6347 !important;
+}
+
+.message.received .bubble-sunset::after {
+  border-right-color: #ff6347 !important;
+}
+
+/* 彩虹糖果 - 七彩渐变风格 */
+.bubble-rainbow {
+  background: linear-gradient(135deg, 
+    #ff6b6b 0%, 
+    #feca57 16%, 
+    #48dbfb 33%, 
+    #ff9ff3 50%, 
+    #54a0ff 66%, 
+    #5f27cd 83%, 
+    #ff6b6b 100%) !important;
+  background-size: 200% 200% !important;
+  border: 3px solid transparent !important;
+  border-image: linear-gradient(135deg, #ff6b6b, #feca57, #48dbfb, #ff9ff3) 1 !important;
+  border-radius: 22px !important;
+  box-shadow: 
+    0 4px 20px rgba(255, 107, 107, 0.4),
+    0 0 30px rgba(255, 159, 243, 0.3) !important;
+  color: #fff !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4) !important;
+  position: relative;
+  animation: rainbowShift 3s linear infinite;
+}
+
+.bubble-rainbow::before {
+  content: '🌈';
+  position: absolute;
+  top: -10px;
+  right: 50%;
+  transform: translateX(50%);
+  font-size: 16px;
+  animation: rainbowBounce 1.5s ease-in-out infinite;
+}
+
+.message.sent .bubble-rainbow::after {
+  border-left-color: #ff9ff3 !important;
+}
+
+.message.received .bubble-rainbow::after {
+  border-right-color: #ff9ff3 !important;
+}
+
+/* 暗夜魅影 - 酷炫暗黑风格 */
+.bubble-dark {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%) !important;
+  border: 2px solid #4a4a6a !important;
+  border-radius: 18px 18px 18px 5px !important;
+  box-shadow: 
+    0 4px 20px rgba(26, 26, 46, 0.6),
+    0 0 40px rgba(79, 172, 254, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+  color: #e0e0ff !important;
+  text-shadow: 0 0 10px rgba(79, 172, 254, 0.5) !important;
+  position: relative;
+}
+
+.bubble-dark::before {
+  content: '🌙';
+  position: absolute;
+  top: -8px;
+  right: 8px;
+  font-size: 14px;
+  animation: moonGlow 3s ease-in-out infinite;
+}
+
+.bubble-dark::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 30% 30%, rgba(79, 172, 254, 0.1) 0%, transparent 50%);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.message.sent .bubble-dark::after {
+  border-left-color: #0f3460 !important;
+}
+
+.message.received .bubble-dark::after {
+  border-right-color: #0f3460 !important;
+}
+
+/* =============================================
+   动画效果
+   ============================================= */
+
+@keyframes bubbleFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-5px) rotate(5deg); }
+}
+
+@keyframes cloudFloat {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(5px); }
+}
+
+@keyframes starTwinkle {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.2); }
+}
+
+@keyframes starGlow {
+  0%, 100% { opacity: 0.8; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes lemonBounce {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-3px) rotate(-5deg); }
+  75% { transform: translateY(-3px) rotate(5deg); }
+}
+
+@keyframes leafSway {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-10deg); }
+  75% { transform: rotate(10deg); }
+}
+
+@keyframes sunsetGlow {
+  0%, 100% { opacity: 0.8; filter: brightness(1); }
+  50% { opacity: 1; filter: brightness(1.3); }
+}
+
+@keyframes rainbowShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes rainbowBounce {
+  0%, 100% { transform: translateX(50%) translateY(0); }
+  50% { transform: translateX(50%) translateY(-8px); }
+}
+
+@keyframes moonGlow {
+  0%, 100% { filter: drop-shadow(0 0 3px rgba(79, 172, 254, 0.5)); }
+  50% { filter: drop-shadow(0 0 10px rgba(79, 172, 254, 0.9)); }
+}
+
+/* =============================================
+   悬停效果
+   ============================================= */
+.bubble-heart:hover,
+.bubble-cloud:hover,
+.bubble-starry:hover,
+.bubble-lemon:hover,
+.bubble-mint:hover,
+.bubble-sunset:hover,
+.bubble-rainbow:hover,
+.bubble-dark:hover {
+  transform: scale(1.02);
+  transition: transform 0.2s ease;
+}
+
+/* =============================================
+   发送/接收消息特殊适配
+   ============================================= */
+
+/* 发送消息的气泡调整 */
+.message.sent [class^="bubble-"] {
+  border-radius: 20px 20px 5px 20px !important;
+}
+
+/* 接收消息的气泡调整 */
+.message.received [class^="bubble-"] {
+  border-radius: 20px 20px 20px 5px !important;
+}
+
+/* 确保文字可读性 */
+[class^="bubble-"] .message-text {
+  position: relative;
+  z-index: 1;
+}
+
+/* 图片消息的适配 */
+[class^="bubble-"] .message-image {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* 文件消息的适配 */
+[class^="bubble-"] .message-file {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+}

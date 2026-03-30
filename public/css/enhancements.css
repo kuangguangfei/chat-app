@@ -1,0 +1,422 @@
+/* =============================================
+   快捷键提示
+   ============================================= */
+
+.keyboard-shortcut-hint {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 12px;
+  z-index: 9999;
+  max-width: 300px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.keyboard-shortcut-hint kbd {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+/* =============================================
+   机器人消息样式 - ChatGLM AI Bot
+   ============================================= */
+
+/* 机器人消息整体样式 */
+.bot-message {
+  position: relative;
+}
+
+.bot-message .message-bubble {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: 1px solid rgba(102, 126, 234, 0.3);
+}
+
+.bot-message .message-bubble::before {
+  content: '🤖';
+  margin-right: 6px;
+  font-size: 14px;
+}
+
+/* 机器人发送者名称样式 */
+.bot-sender {
+  color: #667eea;
+  font-weight: 600;
+}
+
+/* AI 徽章 */
+.bot-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 10px;
+  margin-left: 6px;
+  vertical-align: middle;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* 机器人头像样式 */
+.bot-message .message-avatar {
+  position: relative;
+}
+
+.bot-message .message-avatar::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 12px;
+  height: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: 2px solid white;
+  border-radius: 50%;
+}
+
+/* 机器人消息时间戳 */
+.bot-message .message-time {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* 机器人回复引用样式 */
+.bot-message .message-reply-to {
+  background: rgba(255, 255, 255, 0.15);
+  border-left: 3px solid rgba(255, 255, 255, 0.5);
+}
+
+/* 机器人消息悬停效果 */
+.bot-message .message-bubble:hover {
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* =============================================
+   快捷操作栏
+   ============================================= */
+
+.quick-actions-bar {
+  display: flex;
+  gap: 8px;
+  padding: 8px 16px;
+  background: rgba(0, 0, 0, 0.03);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  align-items: center;
+}
+
+.quick-actions-bar .quick-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: white;
+  color: #333;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.quick-actions-bar .quick-action-btn:hover {
+  background: #f5f5f5;
+  border-color: rgba(0, 0, 0, 0.12);
+}
+
+.quick-actions-bar .quick-action-btn i {
+  font-size: 12px;
+  color: #667eea;
+}
+
+/* =============================================
+   AI 思考 / 打字动画 — 玻璃态 + 流光 + 波浪光点
+   ============================================= */
+
+:root {
+  --ai-typing-orb-1: #818cf8;
+  --ai-typing-orb-2: #a78bfa;
+  --ai-typing-orb-3: #22d3ee;
+  --ai-typing-shine: rgba(255, 255, 255, 0.55);
+  --ai-typing-bubble-bg: rgba(255, 255, 255, 0.42);
+  --ai-typing-bubble-border: rgba(255, 255, 255, 0.65);
+  --ai-typing-bar-bg: rgba(255, 255, 255, 0.5);
+  --ai-typing-bar-border: rgba(99, 102, 241, 0.18);
+}
+
+[data-theme="dark"] {
+  --ai-typing-shine: rgba(255, 255, 255, 0.12);
+  --ai-typing-bubble-bg: rgba(36, 38, 48, 0.72);
+  --ai-typing-bubble-border: rgba(129, 140, 248, 0.28);
+  --ai-typing-bar-bg: rgba(30, 32, 40, 0.85);
+  --ai-typing-bar-border: rgba(129, 140, 248, 0.22);
+}
+
+/* ---------- 底部「正在输入」条 ---------- */
+.bot-typing-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 12px 10px;
+  padding: 10px 14px;
+  background: var(--ai-typing-bar-bg);
+  border: 1px solid var(--ai-typing-bar-border);
+  border-radius: 14px;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow:
+    0 4px 24px rgba(99, 102, 241, 0.12),
+    inset 0 1px 0 var(--ai-typing-shine);
+  animation: aiTypingBarIn 0.38s cubic-bezier(0.34, 1.2, 0.64, 1);
+}
+
+@keyframes aiTypingBarIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.bot-typing-container .message-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 2px rgba(129, 140, 248, 0.35);
+}
+
+.bot-typing-container .message-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bot-typing-container .typing-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.bot-typing-container .typing-sender {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  background: linear-gradient(105deg, #6366f1, #8b5cf6 45%, #06b6d4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-left: 0;
+}
+
+[data-theme="dark"] .bot-typing-container .typing-sender {
+  background: linear-gradient(105deg, #a5b4fc, #c4b5fd 40%, #67e8f9);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* 状态栏中的机器人输入提示（纯色，避免 clip 兼容性） */
+.typing-status.bot-typing {
+  color: #5b5fef;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+[data-theme="dark"] .typing-status.bot-typing {
+  color: #a5b4fc;
+}
+
+.typing-status.bot-typing::before {
+  content: '🤖 ';
+}
+
+/* ---------- 消息列表内「思考中」气泡 ---------- */
+.thinking-message {
+  opacity: 1;
+  animation: thinkingMessageIn 0.42s cubic-bezier(0.34, 1.15, 0.64, 1);
+}
+
+@keyframes thinkingMessageIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.thinking-bubble {
+  position: relative;
+  overflow: hidden;
+  background: var(--ai-typing-bubble-bg) !important;
+  color: var(--text-secondary, #666) !important;
+  border: 1px solid var(--ai-typing-bubble-border) !important;
+  display: flex !important;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px !important;
+  border-radius: 16px !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow:
+    0 8px 32px rgba(99, 102, 241, 0.14),
+    inset 0 1px 0 var(--ai-typing-shine);
+}
+
+.thinking-bubble::before {
+  content: none !important;
+}
+
+.thinking-bubble::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    var(--ai-typing-shine) 45%,
+    transparent 90%
+  );
+  background-size: 240% 100%;
+  animation: thinkingShimmer 2.5s ease-in-out infinite;
+  pointer-events: none;
+  opacity: 0.45;
+}
+
+@keyframes thinkingShimmer {
+  0%, 100% {
+    background-position: 120% 0;
+  }
+  50% {
+    background-position: -60% 0;
+  }
+}
+
+/* ---------- 波浪三色光点（消息气泡 + 底部条共用） ---------- */
+.thinking-dots,
+.bot-typing-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+  z-index: 1;
+}
+
+.thinking-dots .dot,
+.bot-typing-indicator .dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  animation: aiTypingWave 0.95s ease-in-out infinite;
+  will-change: transform, opacity, box-shadow;
+}
+
+.thinking-dots .dot:nth-child(1),
+.bot-typing-indicator .dot:nth-child(1) {
+  background: radial-gradient(circle at 30% 30%, #e0e7ff, var(--ai-typing-orb-1));
+  box-shadow: 0 0 0 0 rgba(129, 140, 248, 0.55);
+  animation-delay: 0ms;
+}
+
+.thinking-dots .dot:nth-child(2),
+.bot-typing-indicator .dot:nth-child(2) {
+  background: radial-gradient(circle at 30% 30%, #ede9fe, var(--ai-typing-orb-2));
+  box-shadow: 0 0 0 0 rgba(167, 139, 250, 0.5);
+  animation-delay: 120ms;
+}
+
+.thinking-dots .dot:nth-child(3),
+.bot-typing-indicator .dot:nth-child(3) {
+  background: radial-gradient(circle at 30% 30%, #cffafe, var(--ai-typing-orb-3));
+  box-shadow: 0 0 0 0 rgba(34, 211, 238, 0.45);
+  animation-delay: 240ms;
+}
+
+@keyframes aiTypingWave {
+  0%,
+  100% {
+    transform: translateY(0) scale(0.88);
+    opacity: 0.45;
+    box-shadow: 0 0 0 0 rgba(129, 140, 248, 0);
+  }
+  40% {
+    transform: translateY(-7px) scale(1.12);
+    opacity: 1;
+    box-shadow: 0 6px 16px rgba(99, 102, 241, 0.35);
+  }
+  55% {
+    transform: translateY(-3px) scale(1);
+    opacity: 0.95;
+  }
+}
+
+.thinking-text {
+  position: relative;
+  z-index: 1;
+  font-size: 14px;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 0.03em;
+  background: linear-gradient(90deg, var(--text-secondary, #888) 0%, #6366f1 50%, var(--text-secondary, #888) 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: thinkingLabelShift 3s ease-in-out infinite;
+}
+
+@keyframes thinkingLabelShift {
+  0%,
+  100% {
+    background-position: 0% center;
+  }
+  50% {
+    background-position: 100% center;
+  }
+}
+
+[data-theme="dark"] .thinking-text {
+  background: linear-gradient(90deg, #a1a1aa 0%, #a5b4fc 45%, #67e8f9 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* 思考中头像：柔和呼吸环 */
+.thinking-message .message-avatar img {
+  animation: avatarPulseAi 2.2s ease-in-out infinite;
+}
+
+@keyframes avatarPulseAi {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 0 rgba(129, 140, 248, 0.45),
+      0 0 0 0 rgba(34, 211, 238, 0);
+  }
+  50% {
+    box-shadow:
+      0 0 0 6px rgba(129, 140, 248, 0),
+      0 0 18px rgba(129, 140, 248, 0.35);
+  }
+}

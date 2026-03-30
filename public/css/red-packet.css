@@ -1,0 +1,988 @@
+/* 红包弹窗样式 */
+.red-packet-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.red-packet-modal-content {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  width: 360px;
+  max-width: 90%;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  animation: slideUp 0.3s ease;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.red-packet-header {
+  background: linear-gradient(135deg, #f5d742 0%, #f39c12 100%);
+  padding: 30px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.red-packet-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='20' cy='20' r='3' fill='rgba(255,255,255,0.1)'/%3E%3Ccircle cx='80' cy='60' r='2' fill='rgba(255,255,255,0.1)'/%3E%3Ccircle cx='50' cy='80' r='2.5' fill='rgba(255,255,255,0.1)'/%3E%3C/svg%3E");
+  background-size: 100px 100px;
+}
+
+.red-packet-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #c0392b;
+  margin-bottom: 10px;
+  position: relative;
+  z-index: 1;
+}
+
+.red-packet-sender {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #c0392b;
+  position: relative;
+  z-index: 1;
+}
+
+.red-packet-sender img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid #c0392b;
+}
+
+.red-packet-body {
+  padding: 40px 20px;
+  text-align: center;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.open-red-packet-btn {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f5d742 0%, #f39c12 100%);
+  border: 4px solid #fff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  animation: pulse 2s infinite;
+}
+
+.open-red-packet-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.open-red-packet-btn i {
+  font-size: 48px;
+  color: #c0392b;
+  margin-bottom: 5px;
+}
+
+.open-red-packet-btn span {
+  font-size: 24px;
+  font-weight: bold;
+  color: #c0392b;
+}
+
+/* 抢自己红包的按钮样式 */
+.open-red-packet-btn.my-packet {
+  background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+  animation: pulse-blue 2s infinite;
+}
+
+.open-red-packet-btn.my-packet i,
+.open-red-packet-btn.my-packet span {
+  color: #fff;
+}
+
+@keyframes pulse-blue {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 4px 20px rgba(116, 185, 255, 0.4);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 6px 30px rgba(116, 185, 255, 0.6);
+  }
+}
+
+.red-packet-footer {
+  background: rgba(0, 0, 0, 0.1);
+  padding: 15px 20px;
+  text-align: center;
+}
+
+.red-packet-info-text {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.red-packet-modal .close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.red-packet-modal .close-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: rotate(90deg);
+}
+
+/* 抢红包结果覆盖层 */
+.grab-result-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  animation: zoomIn 0.5s ease;
+  padding: 20px;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.amount-display {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.amount-number {
+  font-size: 56px;
+  font-weight: bold;
+  color: #f5d742;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.amount-unit {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.balance-display {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 20px;
+}
+
+.lucky-text {
+  font-size: 16px;
+  color: #f5d742;
+  font-weight: bold;
+}
+
+.lucky-text i {
+  margin-right: 5px;
+}
+
+/* 抢红包结果按钮 */
+.grab-result-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+.grab-result-btn {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.grab-result-btn.view-detail-btn {
+  background: linear-gradient(135deg, #f5d742 0%, #f39c12 100%);
+  color: #c0392b;
+  font-weight: 600;
+}
+
+.grab-result-btn.view-detail-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(245, 215, 66, 0.4);
+}
+
+.grab-result-btn.result-close-btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.grab-result-btn.result-close-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* 红包详情样式 */
+.red-packet-detail {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.detail-header {
+  background: linear-gradient(135deg, #f5d742 0%, #f39c12 100%);
+  padding: 25px 20px;
+  text-align: center;
+}
+
+.detail-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #c0392b;
+  margin-bottom: 10px;
+}
+
+.detail-sender {
+  font-size: 13px;
+  color: #c0392b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.expired-tag {
+  background: #c0392b;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+.detail-body {
+  padding: 30px 20px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.detail-amount {
+  font-size: 48px;
+  font-weight: bold;
+  color: #f5d742;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.detail-info {
+  text-align: center;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 25px;
+}
+
+.grab-list {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.grab-list-title {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.grab-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.grab-item:last-child {
+  border-bottom: none;
+}
+
+.grab-item.lucky-king {
+  background: linear-gradient(90deg, rgba(245, 215, 66, 0.2) 0%, rgba(243, 156, 18, 0.1) 100%);
+  margin: 8px -15px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid rgba(245, 215, 66, 0.3);
+}
+
+.grab-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+/* 领取详情头像 */
+.grab-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+.grab-username {
+  font-size: 14px;
+  color: white;
+}
+
+.lucky-tag {
+  background: #f5d742;
+  color: #c0392b;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.grab-amount {
+  font-size: 16px;
+  font-weight: bold;
+  color: #f5d742;
+}
+
+.lucky-king .grab-amount {
+  font-size: 18px;
+}
+
+.detail-footer {
+  padding: 15px 20px;
+  background: rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.detail-close-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  padding: 10px 40px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.detail-close-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* 消息中的红包样式 - 作为 message-bubble 的内容 */
+.message.red-packet-message .message-bubble {
+  background: linear-gradient(135deg, #fc4d08, #e02c26);
+  color: white;
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+  width: 260px !important;
+  min-width: 260px !important;
+  max-width: 260px !important;
+  border-radius: 12px;
+}
+
+/* 已点开红包但未抢到的样式（背景色变灰，但没有已领取标记） */
+.message.red-packet-message .message-bubble.opened {
+  background: linear-gradient(135deg, #f7c77f, #fc6868);
+  opacity: 0.95;
+}
+
+.message.red-packet-message .message-bubble.opened .red-packet-icon {
+  background: linear-gradient(135deg, #e8d5b5, #d4c4a8);
+}
+
+.message.red-packet-message .message-bubble.opened .red-packet-icon i {
+  color: #a08060;
+}
+
+.message.red-packet-message .message-bubble.opened .red-packet-title {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.message.red-packet-message .message-bubble.opened .red-packet-desc {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* 已领取的红包样式 - 有已领取标记 */
+.message.red-packet-message .message-bubble.grabbed {
+  background: linear-gradient(135deg, #f7c77f, #fc6868);
+  opacity: 0.95;
+}
+
+.message.red-packet-message .message-bubble.grabbed .red-packet-icon {
+  background: linear-gradient(135deg, #e8d5b5, #d4c4a8);
+}
+
+.message.red-packet-message .message-bubble.grabbed .red-packet-icon i {
+  color: #a08060;
+}
+
+.message.red-packet-message .message-bubble.grabbed .red-packet-title {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.message.red-packet-message .message-bubble.grabbed .red-packet-desc {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* 已领取标记 - 微信风格小角标 */
+.red-packet-grabbed-tag {
+  position: absolute;
+  top: 40px;
+  right: 8px;
+  background: rgba(255, 255, 255, 0.25);
+  color: white;
+  padding: 3px 10px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.red-packet-grabbed-tag i {
+  font-size: 10px;
+}
+
+.message.red-packet-message .message-bubble {
+  
+    /* 核心：丝滑动画过渡 */
+  transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+  cursor: pointer;
+}
+
+.message.red-packet-message .message-bubble:hover {
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transform: translateY(-4px);
+}
+
+/* 自己发的红包 - 气泡小三角颜色 */
+.message.sent.red-packet-message .message-bubble::after {
+  border-left-color: #f56c6c;
+}
+
+/* 别人发的红包 - 气泡小三角颜色 */
+.message.received.red-packet-message .message-bubble::after {
+  border-right-color: #fa9d3b;
+}
+
+/* 已点开/已领取红包的小三角颜色 */
+.message.sent.red-packet-message .message-bubble.opened::after,
+.message.sent.red-packet-message .message-bubble.grabbed::after {
+  border-left-color: #b8a88a;
+}
+
+.message.received.red-packet-message .message-bubble.opened::after,
+.message.received.red-packet-message .message-bubble.grabbed::after {
+  border-right-color: #c9b896;
+}
+
+.red-packet-content {
+  padding: 14px 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 260px !important;
+  min-width: 260px !important;
+  max-width: 260px !important;
+  box-sizing: border-box;
+}
+
+.red-packet-icon {
+  width: 42px;
+  height: 42px;
+  background: linear-gradient(135deg, #ffd93d 0%, #ffb800 100%);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.red-packet-icon i {
+  font-size: 20px;
+  color: #e8532d;
+}
+
+.red-packet-info {
+  flex: 1;
+  min-width: 0;
+  width: 180px !important;
+  max-width: 180px !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.red-packet-title {
+  font-size: 15px;
+  font-weight: 500;
+  color: white;
+  margin-bottom: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  letter-spacing: 0.3px;
+}
+
+.red-packet-desc {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.8);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.red-packet-desc i {
+  font-size: 10px;
+  opacity: 0.8;
+}
+
+/* 发红包弹窗 */
+.send-red-packet-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000;
+  animation: fadeIn 0.3s ease;
+}
+
+.send-red-packet-modal-content {
+  background: white;
+  width: 380px;
+  max-width: 90%;
+  border-radius: 16px;
+  overflow: hidden;
+  animation: slideUp 0.3s ease;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.send-red-packet-header {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  padding: 25px;
+  text-align: center;
+  color: white;
+}
+
+.send-red-packet-header h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.send-red-packet-body {
+  padding: 25px;
+}
+
+.red-packet-type-selector {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.red-packet-type-btn {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+}
+
+.red-packet-type-btn.active {
+  border-color: #e74c3c;
+  background: linear-gradient(135deg, rgba(231, 76, 60, 0.1) 0%, rgba(192, 57, 43, 0.1) 100%);
+  color: #e74c3c;
+}
+
+.red-packet-type-btn:hover:not(.active) {
+  border-color: #e74c3c;
+}
+
+.red-packet-type-label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.red-packet-type-desc {
+  font-size: 11px;
+  color: #999;
+  display: block;
+}
+
+.red-packet-input-group {
+  margin-bottom: 20px;
+}
+
+.red-packet-input-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.red-packet-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.red-packet-input-wrapper .input-group {
+  flex: 1;
+  margin: 0;
+}
+
+.red-packet-unit {
+  font-size: 14px;
+  color: #999;
+  white-space: nowrap;
+}
+
+.red-packet-textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 14px;
+  resize: none;
+  height: 80px;
+  font-family: inherit;
+}
+
+.red-packet-textarea:focus {
+  outline: none;
+  border-color: #e74c3c;
+}
+
+.red-packet-textarea::placeholder {
+  color: #ccc;
+}
+
+.send-red-packet-footer {
+  padding: 20px 25px;
+  background: #f8f8f8;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.send-red-packet-btn {
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.send-red-packet-btn.cancel {
+  background: #f0f0f0;
+  color: #666;
+}
+
+.send-red-packet-btn.cancel:hover {
+  background: #e0e0e0;
+}
+
+.send-red-packet-btn.submit {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  color: white;
+  box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+}
+
+.send-red-packet-btn.submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(231, 76, 60, 0.4);
+}
+
+.send-red-packet-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+/* 积分余额显示 */
+.coin-balance-display {
+  background: linear-gradient(135deg, #f5d742 0%, #f39c12 100%);
+  color: #c0392b;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.coin-balance-display:hover {
+  transform: scale(1.05);
+}
+
+.coin-balance-display i {
+  font-size: 14px;
+}
+
+/* 暗色主题适配 */
+body.dark-theme .send-red-packet-modal-content {
+  background: #2d2d2d;
+  color: white;
+}
+
+body.dark-theme .send-red-packet-body {
+  background: #2d2d2d;
+}
+
+body.dark-theme .red-packet-type-btn {
+  background: #3d3d3d;
+  border-color: #4d4d4d;
+  color: white;
+}
+
+body.dark-theme .red-packet-type-desc {
+  color: #888;
+}
+
+body.dark-theme .red-packet-input-group label {
+  color: white;
+}
+
+body.dark-theme .red-packet-unit {
+  color: #888;
+}
+
+/* ==================== 顶级用户专属红包样式 ==================== */
+
+/* 顶级用户红包类型选择器 */
+.red-packet-god-types {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: linear-gradient(135deg, rgba(245, 215, 66, 0.1) 0%, rgba(243, 156, 18, 0.1) 100%);
+  border-radius: 12px;
+  border: 1px dashed #f39c12;
+}
+
+.red-packet-god-types .red-packet-type-btn {
+  border-color: #f39c12;
+}
+
+.red-packet-god-types .red-packet-type-btn.active {
+  border-color: #f39c12;
+  background: linear-gradient(135deg, rgba(243, 156, 18, 0.2) 0%, rgba(245, 215, 66, 0.2) 100%);
+}
+
+/* 口令红包输入框 */
+.red-packet-password-input-group {
+  margin: 15px 0;
+}
+
+.red-packet-password-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+}
+
+.red-packet-password-input:focus {
+  outline: none;
+  border-color: #f39c12;
+  box-shadow: 0 0 0 3px rgba(243, 156, 18, 0.2);
+}
+
+/* 红包类型徽章 */
+.red-packet-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 10px;
+  font-weight: bold;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+.red-packet-badge.zero {
+  background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);
+  color: white;
+}
+
+.red-packet-badge.password {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+  color: white;
+}
+
+/* 0元红包特殊样式 */
+.message.red-packet-message .message-bubble.zero-redpacket {
+  background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);
+}
+
+/* 口令红包特殊样式 */
+.message.red-packet-message .message-bubble.password-redpacket {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+}
+
+/* 开红包弹窗中的口令输入 */
+.red-packet-password-input-group {
+  margin-bottom: 20px;
+}
+
+.red-packet-password-input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 3px;
+}
+
+.red-packet-password-input-group input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+  letter-spacing: normal;
+}
+
+.red-packet-password-input-group input:focus {
+  outline: none;
+  border-color: #f5d742;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+body.dark-theme .send-red-packet-footer {
+  background: #252525;
+}
+
+body.dark-theme .send-red-packet-btn.cancel {
+  background: #3d3d3d;
+  color: white;
+}
+
+body.dark-theme .send-red-packet-btn.cancel:hover {
+  background: #4d4d4d;
+}
+
+/* ==================== 反向红包（0元红包）结果样式 ==================== */
+
+/* 反向红包金额显示（红色） */
+.amount-number.reverse-amount {
+  color: #e74c3c !important;
+  text-shadow: 0 2px 10px rgba(231, 76, 60, 0.4);
+}
+
+/* 反向红包文字 */
+.lucky-text.reverse-text {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+/* 反向红包标题 */
+.detail-title:contains('中招了') {
+  color: #e74c3c;
+}
